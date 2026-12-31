@@ -1,13 +1,14 @@
 import { z } from 'zod';
 
 export const LEVELS = ['undergraduate', 'graduate', 'phd'] as const;
-export const FUNDING = ['full', 'partial', 'tuition'] as const;
+export const FUNDING = ['full', 'partial', 'tuition', 'varies'] as const;
 export const FIELDS = [
   'engineering', 'computing', 'science', 'medicine', 'business',
   'law', 'social', 'arts', 'education', 'agriculture',
 ] as const;
 export const LANGUAGE_TEST = ['required', 'not_required', 'varies', 'unknown'] as const;
-export const DATE_TYPES = ['opens', 'deadline', 'interview', 'results', 'start'] as const;
+/** "step" is a later due date for people who have already applied, or for a special group. It never makes a scholarship count as open. */
+export const DATE_TYPES = ['opens', 'deadline', 'step', 'interview', 'results', 'start'] as const;
 
 export type Level = (typeof LEVELS)[number];
 export type Funding = (typeof FUNDING)[number];
@@ -35,6 +36,8 @@ export const importantDate = z.strictObject({
   label: z.string().min(1),
   /** Levels this date applies to. Empty means all of the scholarship's levels. */
   levels: z.array(z.enum(LEVELS)),
+  /** Citizenships this date is limited to. Empty means everyone. */
+  countries: z.array(countryCode),
   note: z.string(),
   /** Wording on the official page that supports the date. */
   quote: z.string(),

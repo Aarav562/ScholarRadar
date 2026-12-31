@@ -1,0 +1,569 @@
+[
+  {
+    "id": "chevening",
+    "pages": [
+      "https://www.chevening.org/scholarships/application-timeline/",
+      "https://www.chevening.org/scholarships/who-can-apply/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "commonwealth-masters",
+    "pages": [
+      "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "commonwealth-shared",
+    "pages": [
+      "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "commonwealth-phd",
+    "pages": [
+      "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-fragile-states/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "gates-cambridge",
+    "pages": [
+      "https://www.gatescambridge.org/apply/timeline/",
+      "https://www.gatescambridge.org/apply/eligibility/",
+      "https://www.gatescambridge.org/programme/the-scholarship/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "rhodes",
+    "pages": [
+      "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "marshall",
+    "pages": [
+      "https://www.marshallscholarship.org/apply/",
+      "https://www.marshallscholarship.org/apply/eligibility/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "warwick-pgr",
+    "pages": [
+      "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "bristol-think-big",
+    "pages": [
+      "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-postgraduate/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "fulbright-foreign-student",
+    "pages": [
+      "https://foreign.fulbrightonline.org/about/foreign-student-program"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "knight-hennessy",
+    "pages": [
+      "https://knight-hennessy.stanford.edu/admission/dates-and-deadlines",
+      "https://knight-hennessy.stanford.edu/admission/eligibility",
+      "https://knight-hennessy.stanford.edu/program/funding"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "mit-need-based",
+    "pages": [
+      "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "harvard-aid",
+    "pages": [
+      "https://college.harvard.edu/financial-aid"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "princeton-aid",
+    "pages": [
+      "https://admission.princeton.edu/cost-aid"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "pearson-toronto",
+    "pages": [
+      "https://future.utoronto.ca/pearson/about/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "ubc-international-scholars",
+    "pages": [
+      "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "mccall-macbain",
+    "pages": [
+      "https://www.mccallmacbainscholars.org/apply",
+      "https://mccallmacbainscholars.org/faq/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "trudeau-phd",
+    "pages": [
+      "https://www.trudeaufoundation.ca/scholarship"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "adelaide-research",
+    "pages": [
+      "https://www.adelaide.edu.au/graduate-research/scholarships/international-scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "adelaide-csc",
+    "pages": [
+      "https://www.adelaide.edu.au/graduate-research/scholarships/international-scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "auckland-doctoral",
+    "pages": [
+      "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "kas-international",
+    "pages": [
+      "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/auslaenderfoerderung"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "boell",
+    "pages": [
+      "https://www.boell.de/en/scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "rosa-luxemburg",
+    "pages": [
+      "https://www.rosalux.de/en/foundation/studienwerk"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "eiffel",
+    "pages": [
+      "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "ens-international-selection",
+    "pages": [
+      "https://www.ens.psl.eu/en/academics/admissions/international-selection"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "paris-saclay-masters",
+    "pages": [
+      "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program-idex"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "emile-boutmy",
+    "pages": [
+      "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "nl-scholarship",
+    "pages": [
+      "https://www.studyinnl.org/finances/nl-scholarship"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "leiden-lexs",
+    "pages": [
+      "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "amsterdam-merit",
+    "pages": [
+      "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarship.html"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "twente-uts",
+    "pages": [
+      "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "radboud",
+    "pages": [
+      "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "groningen-eric-bleumink",
+    "pages": [
+      "https://www.rug.nl/education/scholarships/eric-bleumink-fund"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "swiss-excellence",
+    "pages": [
+      "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+      "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "eth-esop",
+    "pages": [
+      "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "epfl-excellence",
+    "pages": [
+      "https://www.epfl.ch/education/master/?p=9893",
+      "https://www.epfl.ch/education/master/how-to-apply/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "kth",
+    "pages": [
+      "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "lund-global",
+    "pages": [
+      "https://www.lunduniversity.lu.se/admissions/bachelors-and-masters-studies/scholarships-and-awards/lund-university-global-scholarship"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "uppsala-global",
+    "pages": [
+      "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "uppsala-anders-wall",
+    "pages": [
+      "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "chalmers",
+    "pages": [
+      "https://www.chalmers.se/scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "maeci",
+    "pages": [
+      "https://esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "polimi-merit",
+    "pages": [
+      "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "invest-your-talent",
+    "pages": [
+      "https://investyourtalent.esteri.it/",
+      "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+      "https://www.unipd.it/en/scholarships-international-students"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "goi-ies",
+    "pages": [
+      "https://hea.ie/policy/internationalisation/goi-ies/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "trinity-empower",
+    "pages": [
+      "https://www.tcd.ie/swsp/courses/postgraduate/structured-phd-programme/swsp-phd-fees-funding--scholarships/trinity-empower-government-of-ireland-phd-scholarships-2027/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "trinity-global-excellence",
+    "pages": [
+      "https://www.tcd.ie/study/international/scholarships/undergraduate/",
+      "https://www.tcd.ie/study/international/scholarships/postgraduate/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "master-mind",
+    "pages": [
+      "https://www.studyinflanders.be/scholarships/master-mind-scholarships"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "iob-icp-connect",
+    "pages": [
+      "https://uantwerpen.be/en/about-uantwerp/faculties/institute-of-development-policy/development-studies/master-development-studies/application/vlir-uos-scholarship"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "hungarian-diaspora",
+    "pages": [
+      "https://diasporascholarship.hu/en/",
+      "https://diasporascholarship.hu/en/apply/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "turkiye-burslari",
+    "pages": [
+      "https://www.turkiyeburslari.gov.tr/calendar",
+      "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+      "https://www.turkiyeburslari.gov.tr/",
+      "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "turkiye-isdb",
+    "pages": [
+      "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "mext-undergraduate",
+    "pages": [
+      "https://studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+      "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "mext-research",
+    "pages": [
+      "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+      "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "adb-jsp",
+    "pages": [
+      "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "oist-phd",
+    "pages": [
+      "https://www.oist.jp/admissions/phd-program",
+      "https://www.oist.jp/admissions"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "gks-undergraduate",
+    "pages": [
+      "https://www.studyinkorea.go.kr/en/plan/scholarship.do"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "gks-graduate",
+    "pages": [
+      "https://www.studyinkorea.go.kr/en/plan/scholarship.do",
+      "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "kaist-undergraduate",
+    "pages": [
+      "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
+      "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "kaist-graduate",
+    "pages": [
+      "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+      "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "snu-president",
+    "pages": [
+      "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "snu-gsfs",
+    "pages": [
+      "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "schwarzman",
+    "pages": [
+      "https://www.schwarzmanscholars.org/admissions/",
+      "https://www.schwarzmanscholars.org/admissions/application-instructions/"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "yenching",
+    "pages": [
+      "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "nanyang-president",
+    "pages": [
+      "https://www.ntu.edu.sg/admissions/graduate/scholarships/npgs"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "ntu-provost",
+    "pages": [
+      "https://www.ntu.edu.sg/admissions/graduate/scholarships/pga"
+    ],
+    "mode": "auto",
+    "note": ""
+  },
+  {
+    "id": "malaysia-international",
+    "pages": [
+      "https://biasiswa.mohe.gov.my/INTER/index.php"
+    ],
+    "mode": "auto",
+    "note": ""
+  }
+]

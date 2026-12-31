@@ -50,21 +50,30 @@ export type Status =
   | { state: 'closed'; deadline: ImportantDate }
   | { state: 'unknown' };
 
-const appliesTo = (entry: ImportantDate, levels: readonly Level[]) =>
-  levels.length === 0 || entry.levels.length === 0 || entry.levels.some((level) => levels.includes(level));
+/** Who the dates are for. Dates limited to some citizenships count only when the visitor has chosen one of them. */
+export interface Audience {
+  levels: readonly Level[];
+  nationality: string;
+}
+
+const EVERYONE: Audience = { levels: [], nationality: '' };
+
+export const appliesTo = (entry: ImportantDate, { levels, nationality }: Audience) =>
+  (levels.length === 0 || entry.levels.length === 0 || entry.levels.some((level) => levels.includes(level))) &&
+  (entry.countries.length === 0 || entry.countries.includes(nationality));
 
 type Dated = ImportantDate & { date: string };
 
-function dated(scholarship: Scholarship, type: ImportantDate['type'], levels: readonly Level[]): Dated[] {
+function dated(scholarship: Scholarship, type: ImportantDate['type'], audience: Audience): Dated[] {
   return scholarship.dates
-    .filter((entry): entry is Dated => entry.type === type && entry.date !== null && appliesTo(entry, levels))
+    .filter((entry): entry is Dated => entry.type === type && entry.date !== null && appliesTo(entry, audience))
     .sort((a, b) => a.date.localeCompare(b.date));
 }
 
-/** Where the scholarship stands today, for the given levels (empty means any). */
-export function status(scholarship: Scholarship, today: string, levels: readonly Level[] = []): Status {
-  const deadlines = dated(scholarship, 'deadline', levels);
-  const opens = dated(scholarship, 'opens', levels);
+/** Where the scholarship stands today. */
+export function status(scholarship: Scholarship, today: string, audience: Audience = EVERYONE): Status {
+  const deadlines = dated(scholarship, 'deadline', audience);
+  const opens = dated(scholarship, 'opens', audience);
   const next = deadlines.find((entry) => entry.date >= today);
   const nextOpening = opens.find((entry) => entry.date > today);
 
@@ -84,11 +93,11 @@ function matchesDeadline(scholarship: Scholarship, filters: Filters, today: stri
   if (filters.deadline === 'any') return true;
   if (filters.deadline.startsWith('month-')) {
     const month = Number(filters.deadline.slice('month-'.length));
-    return dated(scholarship, 'deadline', filters.levels).some(
+    return dated(scholarship, 'deadline', filters).some(
       (entry) => entry.date >= today && Number(entry.date.slice(5, 7)) === month,
     );
   }
-  const now = status(scholarship, today, filters.levels);
+  const now = status(scholarship, today, filters);
   if (now.state !== 'open') return false;
   return filters.deadline === 'open' || now.daysLeft <= SOON_DAYS;
 }

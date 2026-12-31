@@ -5,7 +5,7 @@ import { eligibility, localToday, matches, NO_FILTERS, status } from '../src/fil
 const TODAY = '2027-01-10';
 
 const date = (type: ImportantDate['type'], day: string | null, levels: ImportantDate['levels'] = []): ImportantDate => ({
-  type, date: day, label: type, levels, note: '', quote: '',
+  type, date: day, label: type, levels, countries: [], note: '', quote: '',
 });
 
 const make = (changes: Partial<Scholarship> = {}): Scholarship => ({
@@ -49,8 +49,22 @@ describe('status', () => {
   });
   it('uses only the dates for the chosen level', () => {
     const item = make({ dates: [date('deadline', '2026-12-01', ['graduate']), date('deadline', '2027-02-01', ['phd'])] });
-    expect(status(item, TODAY, ['graduate']).state).toBe('closed');
-    expect(status(item, TODAY, ['phd']).state).toBe('open');
+    expect(status(item, TODAY, { levels: ['graduate'], nationality: '' }).state).toBe('closed');
+    expect(status(item, TODAY, { levels: ['phd'], nationality: '' }).state).toBe('open');
+  });
+});
+
+describe('dates for some people only', () => {
+  it('ignores follow-up steps', () => {
+    const item = make({ dates: [date('deadline', '2026-11-01'), date('step', '2027-07-08')] });
+    expect(status(item, TODAY).state).toBe('closed');
+  });
+  it('uses a country-limited deadline only for that country', () => {
+    const limited = { ...date('deadline', '2027-01-20'), countries: ['TWN'] };
+    const item = make({ dates: [date('deadline', '2026-11-30'), limited] });
+    expect(status(item, TODAY).state).toBe('closed');
+    expect(status(item, TODAY, { levels: [], nationality: 'IND' }).state).toBe('closed');
+    expect(status(item, TODAY, { levels: [], nationality: 'TWN' }).state).toBe('open');
   });
 });
 
