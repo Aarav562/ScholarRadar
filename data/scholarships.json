@@ -3483,6 +3483,15 @@
         "quote": "November 10, 2026 ~ January 14, 2027, 6:00 PM (KST)"
       },
       {
+        "type": "results",
+        "date": "2027-01-07",
+        "label": "Early admission results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "January 7, 2027, 10:00 AM (KST)"
+      },
+      {
         "type": "deadline",
         "date": "2027-01-14",
         "label": "Regular admission deadline",

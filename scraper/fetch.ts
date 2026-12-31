@@ -15,12 +15,25 @@ const queueByOrigin = new Map<string, Promise<unknown>>();
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
-const request = (url: string) =>
+const requestOnce = (url: string) =>
   fetch(url, {
     headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml', 'accept-language': 'en' },
     signal: AbortSignal.timeout(TIMEOUT_MS),
     redirect: 'follow',
   });
+
+/** Servers often drop idle connections, which makes the next request on them fail. A second try uses a new one. */
+async function request(url: string): Promise<Response> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await requestOnce(url);
+    } catch (error) {
+      const reason = (error as Error & { cause?: { code?: string } }).cause?.code ?? (error as Error).message;
+      if (attempt === 3) throw new Error(`no connection (${reason})`, { cause: error });
+      await sleep(attempt * MIN_GAP_MS);
+    }
+  }
+}
 
 async function loadRobots(origin: string): Promise<Robots> {
   const url = `${origin}/robots.txt`;
@@ -53,6 +66,14 @@ async function readLimited(response: Response): Promise<string> {
   return new TextDecoder(charset).decode(Buffer.concat(chunks));
 }
 
+/** Some sites answer 200 with a security check, an error page, or an empty page that needs JavaScript. */
+export function assertRealPage(text: string) {
+  const start = text.slice(0, 300);
+  if (/security check|captcha|just a moment|are you (a )?human|verify you are human/i.test(start)) throw new BlockedError('the site shows a security check');
+  if (/\b404\b|page not found/i.test(start)) throw new Error('the site shows a "not found" page');
+  if (text.length < 200) throw new Error('the page has almost no text without JavaScript');
+}
+
 async function load(url: string): Promise<string> {
   const gap = await assertAllowed(url);
   try {
@@ -62,7 +83,9 @@ async function load(url: string): Promise<string> {
     if (response.url !== url) await assertAllowed(response.url);
     const type = response.headers.get('content-type') ?? '';
     if (!type.includes('html')) throw new Error(`not an HTML page (${type || 'no content type'})`);
-    return htmlToText(await readLimited(response));
+    const text = htmlToText(await readLimited(response));
+    assertRealPage(text);
+    return text;
   } finally {
     await sleep(gap);
   }
