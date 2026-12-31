@@ -1,0 +1,3943 @@
+[
+  {
+    "id": "chevening",
+    "name": "Chevening Scholarships",
+    "provider": "UK Government (FCDO)",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "One-year master’s degrees in the UK for emerging leaders. Work experience is required, and there is no upper age limit.",
+    "officialUrl": "https://www.chevening.org/scholarships/application-timeline/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Open to many countries and territories. Check that yours has a Chevening country page."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "August 2026.",
+        "quote": "Applications open"
+      },
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Applications close",
+        "levels": [],
+        "countries": [],
+        "note": "October 2026. The exact day is on your country’s page.",
+        "quote": "Please refer to your country page for the deadline."
+      },
+      {
+        "type": "interview",
+        "date": null,
+        "label": "Interviews",
+        "levels": [],
+        "countries": [],
+        "note": "March to April 2027.",
+        "quote": "Interviews take place"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "From mid-June 2027.",
+        "quote": "successful candidates will experience jubilation when interview results are announced from mid-June onwards"
+      },
+      {
+        "type": "step",
+        "date": "2027-07-08",
+        "label": "Unconditional UK university offer due (interviewed applicants only)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The deadline to receive and submit at least one unconditional UK university offer is 17:00 BST (UK time) on 8 July 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "commonwealth-masters",
+    "name": "Commonwealth Master’s Scholarships",
+    "provider": "Commonwealth Scholarship Commission in the UK",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Full-time taught master’s study at a UK university for people who could not otherwise afford it. You apply through a national nominating agency.",
+    "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "funding": "full",
+    "covers": [
+      "Tuition fees",
+      "Monthly stipend",
+      "Return airfare"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "BGD",
+        "BLZ",
+        "BWA",
+        "DMA",
+        "SWZ",
+        "FJI",
+        "GAB",
+        "GMB",
+        "GHA",
+        "GRD",
+        "GUY",
+        "IND",
+        "JAM",
+        "KEN",
+        "KIR",
+        "LSO",
+        "MWI",
+        "MYS",
+        "MDV",
+        "MUS",
+        "MSR",
+        "MOZ",
+        "NAM",
+        "NRU",
+        "NGA",
+        "PAK",
+        "PNG",
+        "RWA",
+        "SHN",
+        "LCA",
+        "VCT",
+        "WSM",
+        "SLE",
+        "SLB",
+        "ZAF",
+        "LKA",
+        "TZA",
+        "TGO",
+        "TON",
+        "TUV",
+        "UGA",
+        "VUT",
+        "ZMB"
+      ],
+      "groups": [],
+      "note": "Citizens of, or people with refugee status in, an eligible Commonwealth country."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-10-20",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Nominators may set earlier dates.",
+        "quote": "The closing date for applications was 16:00 BST on Tuesday 20 October."
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "By July 2027.",
+        "quote": "Applicants can expect to hear the outcome of their applications by July 2027."
+      },
+      {
+        "type": "start",
+        "date": null,
+        "label": "Studies begin",
+        "levels": [],
+        "countries": [],
+        "note": "September or October 2027.",
+        "quote": "Please note that this opportunity is for study in the UK beginning in September/October 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "commonwealth-shared",
+    "name": "Commonwealth Shared Scholarships",
+    "provider": "Commonwealth Scholarship Commission in the UK",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Master’s scholarships run jointly with UK universities for candidates from eligible Commonwealth countries.",
+    "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "funding": "full",
+    "covers": [
+      "Tuition fees",
+      "Monthly stipend",
+      "Return airfare"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "BGD",
+        "BLZ",
+        "BWA",
+        "DMA",
+        "SWZ",
+        "FJI",
+        "GAB",
+        "GMB",
+        "GHA",
+        "GRD",
+        "GUY",
+        "IND",
+        "JAM",
+        "KEN",
+        "KIR",
+        "LSO",
+        "MWI",
+        "MYS",
+        "MDV",
+        "MUS",
+        "MSR",
+        "MOZ",
+        "NAM",
+        "NRU",
+        "NGA",
+        "PAK",
+        "PNG",
+        "RWA",
+        "SHN",
+        "LCA",
+        "VCT",
+        "WSM",
+        "SLE",
+        "SLB",
+        "ZAF",
+        "LKA",
+        "TZA",
+        "TGO",
+        "TON",
+        "TUV",
+        "UGA",
+        "VUT",
+        "ZMB"
+      ],
+      "groups": [],
+      "note": "Citizens of, or people with refugee status in, an eligible Commonwealth country."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-10",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The closing date for applications was 16:00 GMT on Thursday 10 December 2026."
+      },
+      {
+        "type": "start",
+        "date": null,
+        "label": "Studies begin",
+        "levels": [],
+        "countries": [],
+        "note": "September or October 2027.",
+        "quote": "The scholarships are for study in the UK beginning in September/October 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "commonwealth-phd",
+    "name": "Commonwealth PhD Scholarships",
+    "provider": "Commonwealth Scholarship Commission in the UK",
+    "hostCountry": "GBR",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Full-time doctoral study at a UK university for applicants from least developed countries and vulnerable states in the Commonwealth.",
+    "officialUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-fragile-states/",
+    "funding": "full",
+    "covers": [
+      "Tuition fees",
+      "Monthly stipend",
+      "Return airfare"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "BGD",
+        "GMB",
+        "KIR",
+        "LSO",
+        "MWI",
+        "MOZ",
+        "NGA",
+        "PAK",
+        "RWA",
+        "SLE",
+        "SLB",
+        "LKA",
+        "TZA",
+        "TGO",
+        "TUV",
+        "UGA",
+        "ZMB"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-10-20",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Nominators may set earlier dates.",
+        "quote": "The closing date for applications was 16:00 BST on Tuesday 20 October."
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "By July 2027.",
+        "quote": "Applicants can expect to hear the outcome of their applications by July 2027."
+      },
+      {
+        "type": "start",
+        "date": null,
+        "label": "Studies begin",
+        "levels": [],
+        "countries": [],
+        "note": "September or October 2027.",
+        "quote": "Please note that this opportunity is for study in the UK beginning in September/October 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "gates-cambridge",
+    "name": "Gates Cambridge Scholarship",
+    "provider": "Gates Cambridge Trust",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Around 70 full-cost awards a year for a postgraduate degree in any subject at the University of Cambridge.",
+    "officialUrl": "https://www.gatescambridge.org/apply/timeline/",
+    "funding": "full",
+    "covers": [
+      "Full cost of study",
+      "Airfare at the start and end of the course"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "GBR"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-09-11",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications open 11th September 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-10-14",
+        "label": "Deadline for US citizens living in the USA",
+        "levels": [],
+        "countries": [
+          "USA"
+        ],
+        "note": "",
+        "quote": "Application deadline Wednesday 14th October 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-08",
+        "label": "Deadline for everyone else (some courses)",
+        "levels": [],
+        "countries": [],
+        "note": "Depends on your course. Check the Course Directory.",
+        "quote": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-06",
+        "label": "Deadline for everyone else (other courses)",
+        "levels": [],
+        "countries": [],
+        "note": "Depends on your course. Check the Course Directory.",
+        "quote": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027"
+      },
+      {
+        "type": "interview",
+        "date": "2027-03-22",
+        "label": "Selection panels (everyone else)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Monday 22nd March and Tuesday 23rd March 2027"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Scholarships offered (everyone else)",
+        "levels": [],
+        "countries": [],
+        "note": "By early April 2027.",
+        "quote": "by early April 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "rhodes",
+    "name": "Rhodes Scholarship",
+    "provider": "Rhodes Trust",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Fully funded full-time postgraduate study at the University of Oxford for two or more years.",
+    "officialUrl": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+    "funding": "full",
+    "covers": [
+      "Course fees",
+      "Annual stipend",
+      "Visa and health surcharge",
+      "Flights to and from the UK"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Awards are organised by country or region. Check which one you fall under."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Applications reopen",
+        "levels": [],
+        "countries": [],
+        "note": "During 2027. No date announced yet.",
+        "quote": "You can sign up to our mailing list to be notified when applications reopen in 2027, for entry to University of Oxford in 2028."
+      }
+    ],
+    "cycle": "2028 entry",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "marshall",
+    "name": "Marshall Scholarship",
+    "provider": "Marshall Aid Commemoration Commission",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "One or two years of master’s study, or up to three years of doctoral study, at any UK university. Needs a GPA of at least 3.7 and your college’s endorsement.",
+    "officialUrl": "https://www.marshallscholarship.org/apply/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "USA"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "Summer 2027.",
+        "quote": "Applications for 2028 will open in summer 2027."
+      }
+    ],
+    "cycle": "2028",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "warwick-pgr",
+    "name": "Warwick Postgraduate Research Scholarships",
+    "provider": "University of Warwick",
+    "hostCountry": "GBR",
+    "levels": [
+      "phd"
+    ],
+    "summary": "One application considers you for several research scholarships, including the Chancellor’s awards.",
+    "officialUrl": "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_int/",
+    "funding": "full",
+    "covers": [
+      "Academic fees",
+      "Tax-free maintenance stipend"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Some of the individual awards have their own rules."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-07",
+        "label": "Course application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Course Applications 7 December 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-10",
+        "label": "Scholarship application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Scholarship Applications 10 December 2026"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-05",
+        "label": "Offers released",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Results of the Scholarships will be communicated by email by 5 March 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "bristol-think-big",
+    "name": "Think Big Scholarships",
+    "provider": "University of Bristol",
+    "hostCountry": "GBR",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Money towards tuition for international students. You can apply before you have an offer.",
+    "officialUrl": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-postgraduate/",
+    "funding": "partial",
+    "covers": [
+      "Part of tuition fees"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students classed as overseas for fee purposes."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-03-19",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The application deadline is 19 March 2027 at 1 pm UK time."
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "By the end of May 2027.",
+        "quote": "You will be contacted about the outcome of your application by the end of May 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "fulbright-foreign-student",
+    "name": "Fulbright Foreign Student Program",
+    "provider": "US Department of State and partner governments",
+    "hostCountry": "USA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Lets graduate students, young professionals and artists from more than 160 countries study and do research in the United States.",
+    "officialUrl": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "USA"
+      ],
+      "groups": [],
+      "note": "Runs in more than 160 countries. Rules differ in each one."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "Set by the Fulbright office in your country.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Different in every country. Check with your Fulbright Commission or US Embassy.",
+        "quote": "Program eligibility and selection procedures vary widely by country."
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "knight-hennessy",
+    "name": "Knight-Hennessy Scholars",
+    "provider": "Stanford University",
+    "hostCountry": "USA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Funding and leadership training for students on any eligible full-time graduate programme at Stanford.",
+    "officialUrl": "https://knight-hennessy.stanford.edu/admission/dates-and-deadlines",
+    "funding": "full",
+    "covers": [
+      "Tuition and fees",
+      "Living stipend",
+      "Yearly travel stipend"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Stanford says US rules currently prevent it from processing applications from people who live in Iran."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-10-06",
+        "label": "Scholarship application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The Knight-Hennessy Scholars application deadline is October 6, 2026, 1:00pm Pacific Time."
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-01",
+        "label": "Latest date to apply to your Stanford degree",
+        "levels": [],
+        "countries": [],
+        "note": "Your programme may close earlier.",
+        "quote": "You must submit your graduate degree program application by December 1, 2026 to remain eligible for Knight-Hennessy Scholars."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "mit-need-based",
+    "name": "MIT Scholarship (need-based aid)",
+    "provider": "Massachusetts Institute of Technology",
+    "hostCountry": "USA",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "MIT says it meets 100% of demonstrated financial need for international undergraduates, using the same process as for domestic students.",
+    "officialUrl": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+    "funding": "varies",
+    "covers": [
+      "Up to 100% of demonstrated need"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Financial aid deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not given on the page we read. Check MIT Student Financial Services.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "harvard-aid",
+    "name": "Harvard College financial aid",
+    "provider": "Harvard University",
+    "hostCountry": "USA",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Need-based aid for all undergraduates, regardless of nationality or citizenship.",
+    "officialUrl": "https://college.harvard.edu/financial-aid",
+    "funding": "varies",
+    "covers": [
+      "Based on family income"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Financial aid deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not given on the page we read. Check Harvard’s financial aid site.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "princeton-aid",
+    "name": "Princeton financial aid",
+    "provider": "Princeton University",
+    "hostCountry": "USA",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Grant aid that is not paid back, with the same policy for international students as for everyone else.",
+    "officialUrl": "https://admission.princeton.edu/cost-aid",
+    "funding": "varies",
+    "covers": [
+      "Based on family finances"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-11-09",
+        "label": "Aid forms due (Early Action)",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "Nov. 9 Feb. 1 March 9"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Aid forms due (Regular Decision)",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "Nov. 9 Feb. 1 March 9"
+      },
+      {
+        "type": "step",
+        "date": "2027-03-09",
+        "label": "Aid forms due (transfer students)",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "Nov. 9 Feb. 1 March 9"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "pearson-toronto",
+    "name": "Lester B. Pearson International Student Scholarships",
+    "provider": "University of Toronto",
+    "hostCountry": "CAN",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Four years of undergraduate study at Toronto. Your school must nominate you.",
+    "officialUrl": "https://future.utoronto.ca/pearson/about/",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Books",
+      "Incidental fees",
+      "Residence for four years"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For international students. Check how the university defines this."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-07-06",
+        "label": "School nominations open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Nominations will be accepted beginning July 6, 2026."
+      },
+      {
+        "type": "deadline",
+        "date": "2026-10-09",
+        "label": "School nomination deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "School nomination deadline: October 9, 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-10-16",
+        "label": "University application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Student OUAC admission application deadline: October 16, 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-11-06",
+        "label": "Scholarship application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Student scholarship application deadline and documentation submission deadline: November 6, 2026"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "ubc-international-scholars",
+    "name": "UBC International Scholars Program",
+    "provider": "University of British Columbia",
+    "hostCountry": "CAN",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Awards for international students with strong grades, leadership and significant financial need. Your school must nominate you.",
+    "officialUrl": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "funding": "varies",
+    "covers": [
+      "Amount depends on financial need"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CAN"
+      ],
+      "groups": [],
+      "note": "You must study in Canada on a study permit."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "You must meet UBC’s English Language Admission Standard by January 31.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-02",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Applications for September 2027 are closed.",
+        "quote": "By December 2 (deadline extended): Submit your completed International Scholars Program application"
+      },
+      {
+        "type": "step",
+        "date": "2027-01-31",
+        "label": "Documents due (existing applicants only)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "your document deadline is January 31"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "February to April 2027.",
+        "quote": "Results will be released on a rolling basis throughout the months of February – April."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "mccall-macbain",
+    "name": "McCall MacBain Scholarships",
+    "provider": "McCall MacBain Foundation and McGill University",
+    "hostCountry": "CAN",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A funded master’s or second-entry professional degree at McGill, with a leadership programme.",
+    "officialUrl": "https://www.mccallmacbainscholars.org/apply",
+    "funding": "full",
+    "covers": [
+      "Tuition and fees",
+      "Monthly living stipend",
+      "Relocation grant"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "You must meet McGill’s own language requirements.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-08-19",
+        "label": "Deadline for graduates of universities outside Canada and the US",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "August 19, 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-09-23",
+        "label": "Deadline for graduates of universities in Canada and the US",
+        "levels": [],
+        "countries": [],
+        "note": "Also applies to Canadians abroad.",
+        "quote": "September 23, 2026"
+      },
+      {
+        "type": "start",
+        "date": null,
+        "label": "Studies begin",
+        "levels": [],
+        "countries": [],
+        "note": "September 2027.",
+        "quote": "will begin their studies at McGill University in September 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "trudeau-phd",
+    "name": "Pierre Elliott Trudeau Foundation PhD Scholarship",
+    "provider": "Pierre Elliott Trudeau Foundation",
+    "hostCountry": "CAN",
+    "levels": [
+      "phd"
+    ],
+    "summary": "For doctoral students in the humanities and social sciences whose research matters to Canada and the world.",
+    "officialUrl": "https://www.trudeaufoundation.ca/scholarship",
+    "funding": "full",
+    "covers": [
+      "Up to CAD 50,000 a year for tuition and living costs",
+      "Up to CAD 20,000 a year for research and travel"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Not stated on the page we read."
+    },
+    "fields": [
+      "social",
+      "arts",
+      "law",
+      "education"
+    ],
+    "fieldsNote": "Humanities and social sciences.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not given on the page we read.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "adelaide-research",
+    "name": "Adelaide University Research Scholarships and RTP Scholarships",
+    "provider": "Adelaide University",
+    "hostCountry": "AUS",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For PhD and Master of Philosophy candidates in every discipline.",
+    "officialUrl": "https://www.adelaide.edu.au/graduate-research/scholarships/international-scholarships",
+    "funding": "full",
+    "covers": [
+      "Living stipend",
+      "100% tuition fee waiver",
+      "Relocation and health cover allowances where applicable"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "In the competitive rounds, international applicants need an Australian or New Zealand qualification."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "International applicants must show they meet English requirements by the closing date.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-11-02",
+        "label": "First round closed",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The first round closed for applications on 2 November 2026."
+      },
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Second round opens",
+        "levels": [],
+        "countries": [],
+        "note": "Mid-February 2027.",
+        "quote": "The next two rounds will open in mid-February 2027 and mid-July 2027."
+      },
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Third round opens",
+        "levels": [],
+        "countries": [],
+        "note": "Mid-July 2027.",
+        "quote": "The next two rounds will open in mid-February 2027 and mid-July 2027."
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "adelaide-csc",
+    "name": "China Scholarship Council – Adelaide University Scholarship",
+    "provider": "Adelaide University and China Scholarship Council",
+    "hostCountry": "AUS",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Fully funded PhD places for candidates from China. You apply to Adelaide first, then to the China Scholarship Council.",
+    "officialUrl": "https://www.adelaide.edu.au/graduate-research/scholarships/international-scholarships",
+    "funding": "full",
+    "covers": [
+      "Fully funded research scholarship"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "CHN"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "You must meet Adelaide’s English requirements by the closing date.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-10-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Adelaide University applications will be open from 01 October 2026 to 01 February 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Adelaide University applications will be open from 01 October 2026 to 01 February 2027."
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Conditional offers",
+        "levels": [],
+        "countries": [],
+        "note": "March 2027. You then apply to the China Scholarship Council around April to May.",
+        "quote": "in March 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "auckland-doctoral",
+    "name": "University of Auckland Doctoral Scholarships",
+    "provider": "University of Auckland",
+    "hostCountry": "NZL",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Anyone offered a doctoral place is considered. There are four rounds a year and no separate application.",
+    "officialUrl": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html",
+    "funding": "full",
+    "covers": [
+      "Tax-free stipend of NZD 36,887 a year",
+      "Tuition fees",
+      "Health insurance charge"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-11-01",
+        "label": "Apply by (round 1)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 November 2026 1 February 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Apply by (round 2)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 February 2027 1 April 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-04-01",
+        "label": "Offers made by (round 2)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 February 2027 1 April 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-05-01",
+        "label": "Apply by (round 3)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 May 2027 1 July 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-08-01",
+        "label": "Apply by (round 4)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 August 2027 1 October 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "kas-international",
+    "name": "Konrad-Adenauer-Stiftung International Scholarship",
+    "provider": "Konrad-Adenauer-Stiftung",
+    "hostCountry": "DEU",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "For socially engaged international students. Bachelor’s applicants must have finished two semesters in Germany.",
+    "officialUrl": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/auslaenderfoerderung",
+    "funding": "partial",
+    "covers": [
+      "Up to €992 a month (bachelor’s and master’s)",
+      "Up to €1,400 a month (PhD)",
+      "Health insurance subsidy"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "DEU"
+      ],
+      "groups": [],
+      "note": "Aimed mainly at applicants from non-EU countries. German applicants use a different programme."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "German at B2 level or higher.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-07-15",
+        "label": "Deadline if you already live in Germany",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year."
+      },
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Deadline if you apply from abroad",
+        "levels": [],
+        "countries": [],
+        "note": "Set by the local KAS office. Not every office takes part each year.",
+        "quote": "If you are living in your home country or region, you may apply through your local KAS office."
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "boell",
+    "name": "Heinrich Böll Foundation Scholarships",
+    "provider": "Heinrich-Böll-Stiftung",
+    "hostCountry": "DEU",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For international master’s and PhD students in Germany, with priority for applicants from developing (DAC) countries who do not yet live there.",
+    "officialUrl": "https://www.boell.de/en/scholarships",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Priority goes to applicants from DAC countries."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-01-15",
+        "label": "Spring round opens",
+        "levels": [],
+        "countries": [],
+        "note": "The foundation reports a cyberattack on its systems. Check that the portal is working.",
+        "quote": "The online application portal opens on January 15, 2027, and closes on March 1, 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-03-01",
+        "label": "Spring round deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The online application portal opens on January 15, 2027, and closes on March 1, 2027."
+      },
+      {
+        "type": "opens",
+        "date": "2027-07-15",
+        "label": "Autumn round opens",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Fall 2027: 15 July 2027 until 1 September 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-09-01",
+        "label": "Autumn round deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Fall 2027: 15 July 2027 until 1 September 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "rosa-luxemburg",
+    "name": "Rosa-Luxemburg-Stiftung International Scholarships",
+    "provider": "Rosa-Luxemburg-Stiftung",
+    "hostCountry": "DEU",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For international master’s and PhD students living in Germany for their studies or research.",
+    "officialUrl": "https://www.rosalux.de/en/foundation/studienwerk",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "DEU"
+      ],
+      "groups": [],
+      "note": "Some international students fall under the domestic programme instead."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "German at B2 level or higher.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-10-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "For grants starting the following April. The page gives the day without a year.",
+        "quote": "1 October"
+      }
+    ],
+    "cycle": "2028",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "eiffel",
+    "name": "France Excellence Eiffel Scholarship",
+    "provider": "French Ministry for Europe and Foreign Affairs",
+    "hostCountry": "FRA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Brings top international students to French master’s and PhD programmes. The French institution applies for you, so contact it well before the deadline.",
+    "officialUrl": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "FRA"
+      ],
+      "groups": [],
+      "note": "Age limits: up to 29 for master’s and up to 35 for PhD."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Call opens",
+        "levels": [],
+        "countries": [],
+        "note": "October 2026.",
+        "quote": "Opening of the call for applications: October 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-06",
+        "label": "Institutions’ deadline",
+        "levels": [],
+        "countries": [],
+        "note": "This is for institutions. Their own deadline for students is earlier.",
+        "quote": "Deadline for the reception of applications by Campus France: January 6, 2027 included."
+      },
+      {
+        "type": "results",
+        "date": "2027-04-12",
+        "label": "Results from",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Publication of results: from the 12th of April, 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "ens-international-selection",
+    "name": "ENS-PSL International Selection",
+    "provider": "École normale supérieure – PSL",
+    "hostCountry": "FRA",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "A competitive exam for entry in the third year of a bachelor’s or first year of a master’s. Selected students get accommodation and a grant for three years.",
+    "officialUrl": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "funding": "varies",
+    "covers": [
+      "Grant",
+      "Accommodation"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For international students. See the page for the full conditions."
+    },
+    "fields": [
+      "arts",
+      "social",
+      "science",
+      "computing"
+    ],
+    "fieldsNote": "Separate competitions for arts and humanities and for sciences.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-10-16",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+      },
+      {
+        "type": "interview",
+        "date": "2027-02-15",
+        "label": "Arts and humanities tests begin",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Between 15 February 2027 and 26 February 2027"
+      },
+      {
+        "type": "interview",
+        "date": "2027-03-03",
+        "label": "Science tests begin",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Between 3 March 2027 and 19 March 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-09",
+        "label": "Arts and humanities results from",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "From 9 March 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-26",
+        "label": "Science results from",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "From 26 March 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "paris-saclay-masters",
+    "name": "Paris-Saclay International Master’s Scholarships",
+    "provider": "Université Paris-Saclay",
+    "hostCountry": "FRA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "€10,000 a year for international students admitted to a Paris-Saclay master’s. You must be selected by your programme first.",
+    "officialUrl": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program-idex",
+    "funding": "partial",
+    "covers": [
+      "€10,000 a year",
+      "Up to €900 a year for travel and visa"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "FRA"
+      ],
+      "groups": [],
+      "note": "You must be under 30 in the year you apply."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "2027 dates are not announced yet. Last year’s deadline was 31 March 2026.",
+        "quote": "Tuesday 31 March 2026, 11:59pm"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "emile-boutmy",
+    "name": "Émile Boutmy Scholarship",
+    "provider": "Sciences Po",
+    "hostCountry": "FRA",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Tuition reductions for first-time applicants to Sciences Po from outside the European Union.",
+    "officialUrl": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship",
+    "funding": "tuition",
+    "covers": [
+      "Undergraduate: full or €9,500 tuition exemption",
+      "Master’s: €18,500 a year tuition exemption"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE",
+        "NOR"
+      ],
+      "groups": [
+        "EU"
+      ],
+      "note": "Dual citizens of an EU country are not eligible."
+    },
+    "fields": [
+      "social",
+      "law",
+      "arts",
+      "business"
+    ],
+    "fieldsNote": "Programmes taught at Sciences Po.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-10-18",
+        "label": "Master’s deadline (1st committee)",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "18 October (1st committee, results before January 20)"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-11-29",
+        "label": "Master’s deadline (2nd committee)",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "29 November (2nd committee, results before March 2)"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-13",
+        "label": "Undergraduate deadline (schools outside France)",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "January 13, 2027 (results in April)"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-04-01",
+        "label": "Undergraduate deadline (French schools)",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "April 1st, 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "nl-scholarship",
+    "name": "NL Scholarship",
+    "provider": "Dutch Ministry of Education and Dutch universities",
+    "hostCountry": "NLD",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "€5,000 in your first year at one of the participating Dutch universities.",
+    "officialUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+    "funding": "partial",
+    "covers": [
+      "€5,000 in the first year"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Set by each university. The 2027/28 round is open.",
+        "quote": "Check the institution's website for the specific deadlines for the 2027-2028 application rounds."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "leiden-lexs",
+    "name": "Leiden University Excellence Scholarship (LExS)",
+    "provider": "Leiden University",
+    "hostCountry": "NLD",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "€10,000 to €19,000 off tuition for excellent master’s students. About 25 are awarded each year.",
+    "officialUrl": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "funding": "tuition",
+    "covers": [
+      "€10,000 to €19,000 of tuition"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA",
+        "EFTA"
+      ],
+      "note": "Advanced LLMs and the MSc in International Relations and Diplomacy accept all nationalities."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 December 2026"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Nominations",
+        "levels": [],
+        "countries": [],
+        "note": "Within 10 weeks of the deadline.",
+        "quote": "The faculty selection committees will nominate their LExS recipients within 10 weeks of the LExS deadline."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "amsterdam-merit",
+    "name": "Amsterdam Merit Scholarships",
+    "provider": "University of Amsterdam",
+    "hostCountry": "NLD",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "For outstanding master’s students from outside the EU/EEA. Each faculty runs its own round.",
+    "officialUrl": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarship.html",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Different for each faculty.",
+        "quote": "Deadlines for the AMS differ per Faculty or Graduate School."
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "twente-uts",
+    "name": "University of Twente Scholarship",
+    "provider": "University of Twente",
+    "hostCountry": "NLD",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "€3,000 to €22,000 for one year for excellent students admitted to a Twente master’s.",
+    "officialUrl": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+    "funding": "partial",
+    "covers": [
+      "€3,000 to €22,000 for one year"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "AUT",
+        "BEL",
+        "BGR",
+        "CZE",
+        "DNK",
+        "EST",
+        "FIN",
+        "FRA",
+        "DEU",
+        "GRC",
+        "HUN",
+        "IRL",
+        "ITA",
+        "LVA",
+        "LTU",
+        "LUX",
+        "MLT",
+        "NLD",
+        "POL",
+        "PRT",
+        "ROU",
+        "SVK",
+        "SVN",
+        "ESP",
+        "SWE",
+        "ISL",
+        "LIE",
+        "NOR"
+      ],
+      "groups": [],
+      "note": "The university lists every eligible country on its page."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "You must meet the general English test requirement.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-10-15",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application form opens per 15 October 2026, 09.00 CET"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-04-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application forms closes per 1 April 2027, 16.00 CET"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "First week of May 2027.",
+        "quote": "Results will be announced in the first week of May 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "radboud",
+    "name": "Radboud Scholarship Programme",
+    "provider": "Radboud University",
+    "hostCountry": "NLD",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Cuts the master’s tuition fee to about €2,771. Up to 32 places for 2027/28.",
+    "officialUrl": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+    "funding": "partial",
+    "covers": [
+      "Most of the tuition fee",
+      "Visa and residence permit",
+      "Health and liability insurance"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [
+      "arts",
+      "law",
+      "business",
+      "science",
+      "social"
+    ],
+    "fieldsNote": "Arts, law, management, philosophy, science and social sciences.",
+    "languageTest": "required",
+    "languageNote": "You must meet your programme’s English requirement.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-01-31",
+        "label": "Submit your application",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "You must have submitted your application in the online OSIRIS Application system on 31 January 2027 23:59 CET at the latest."
+      },
+      {
+        "type": "step",
+        "date": "2027-02-14",
+        "label": "Application must be complete",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "your application needs to be complete by 14 February 2027 23:59 CET at the latest"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "groningen-eric-bleumink",
+    "name": "Eric Bleumink Fellowship",
+    "provider": "University of Groningen",
+    "hostCountry": "NLD",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Up to four full awards a year for master’s students from listed countries. You cannot apply directly: the admissions office nominates from its applicants.",
+    "officialUrl": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "International travel",
+      "Living costs",
+      "Books",
+      "Health insurance"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "AFG",
+        "AGO",
+        "BGD",
+        "BEN",
+        "BTN",
+        "BFA",
+        "BDI",
+        "KHM",
+        "TCD",
+        "COM",
+        "DJI",
+        "ERI",
+        "ETH",
+        "GMB",
+        "GIN",
+        "GNB",
+        "HTI",
+        "KIR",
+        "LSO",
+        "LBR",
+        "MDG",
+        "MWI",
+        "MLI",
+        "MRT",
+        "MOZ",
+        "MMR",
+        "NPL",
+        "RWA",
+        "STP",
+        "SEN",
+        "SLE",
+        "SLB",
+        "SOM",
+        "TZA",
+        "TGO",
+        "TUV",
+        "UGA",
+        "VUT",
+        "YEM",
+        "TLS",
+        "SSD",
+        "CAF",
+        "ZMB",
+        "BOL",
+        "CPV",
+        "COG",
+        "GHA",
+        "HND",
+        "IND",
+        "PRK",
+        "KGZ",
+        "MNG",
+        "MAR",
+        "NGA",
+        "VNM",
+        "UZB",
+        "UKR",
+        "DZA",
+        "CMR",
+        "COD",
+        "EGY",
+        "IRN",
+        "CIV",
+        "JOR",
+        "KEN",
+        "FSM",
+        "NIC",
+        "NER",
+        "PAK",
+        "PNG",
+        "PHL",
+        "WSM",
+        "LKA",
+        "SDN",
+        "TJK",
+        "TKL",
+        "TUN",
+        "ZWE",
+        "LAO"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "You must meet your programme’s English requirement.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-11-30",
+        "label": "Apply for your master’s by",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "Only applications submitted before 1 December in both Studielink and the Progress Portal will be considered for nomination."
+      },
+      {
+        "type": "results",
+        "date": "2027-02-28",
+        "label": "Outcome by",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "will inform all nominees of the outcome of the selection procedure before 1 March"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "swiss-excellence",
+    "name": "Swiss Government Excellence Scholarships",
+    "provider": "Swiss Confederation (FCS)",
+    "hostCountry": "CHE",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For PhD students, early-career researchers and art master’s students from about 180 countries. You need a letter of support from a Swiss supervisor for research and PhD awards.",
+    "officialUrl": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+    "funding": "partial",
+    "covers": [
+      "CHF 2,450 a month",
+      "Health insurance for non-EU/EFTA scholars",
+      "CHF 600 towards a rental deposit"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE"
+      ],
+      "groups": [],
+      "note": "Open to applicants from 183 countries. The type of award depends on the country."
+    },
+    "fields": [],
+    "fieldsNote": "Master’s awards are for art and music only.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-08-20",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications are open starting August 20, 2026."
+      },
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Different for each country. See the country lists on the official page.",
+        "quote": "Information on application deadlines and scholarship available by country of origin will be published here in August 2026."
+      },
+      {
+        "type": "start",
+        "date": "2027-09-01",
+        "label": "Scholarship starts",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Start date: 1 September 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "eth-esop",
+    "name": "ETH Excellence Scholarship & Opportunity Programme",
+    "provider": "ETH Zurich",
+    "hostCountry": "CHE",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Covers study and living costs for a master’s at ETH. About 60 awards for 2027/28, aimed at the top 10% of bachelor’s graduates.",
+    "officialUrl": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "funding": "full",
+    "covers": [
+      "CHF 13,500 a semester",
+      "Tuition fee waiver"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Nationality is not mentioned on the page."
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science",
+      "agriculture"
+    ],
+    "fieldsNote": "Master’s programmes at ETH Zurich.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-11-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The next application window is open Nov, 1 - Nov, 30 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-11-30",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The next application window is open Nov, 1 - Nov, 30 2026"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "End of March 2027.",
+        "quote": "The decision is communicated at the end of March."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "epfl-excellence",
+    "name": "EPFL Master Excellence Fellowships",
+    "provider": "EPFL",
+    "hostCountry": "CHE",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "CHF 10,000 a semester and guaranteed housing for outstanding students starting a master’s.",
+    "officialUrl": "https://www.epfl.ch/education/master/?p=9893",
+    "funding": "partial",
+    "covers": [
+      "CHF 10,000 a semester",
+      "Guaranteed housing"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science"
+    ],
+    "fieldsNote": "Master’s programmes at EPFL.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-15",
+        "label": "Deadline for external applicants",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Only applications that are paid for and validated by 15 December at the latest will be considered for the Excellence Fellowship."
+      },
+      {
+        "type": "step",
+        "date": "2027-01-31",
+        "label": "Deadline for EPFL students continuing in the same field",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "January 31 for EPFL students applying for a consecutive Master’s degree."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "kth",
+    "name": "KTH Scholarship",
+    "provider": "KTH Royal Institute of Technology",
+    "hostCountry": "SWE",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Full tuition for a one- or two-year master’s. KTH must be your first choice on universityadmissions.se.",
+    "officialUrl": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+    "funding": "tuition",
+    "covers": [
+      "Full tuition fee"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE"
+      ],
+      "groups": [
+        "EEA"
+      ],
+      "note": "You must be a fee-paying student, which normally means a citizen from outside the EU, EEA and Switzerland."
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science"
+    ],
+    "fieldsNote": "Master’s programmes at KTH.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-12-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 December 2026: Application opens"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "15 January 2027: Application closes"
+      },
+      {
+        "type": "results",
+        "date": "2027-04-01",
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 April 2027: Scholarship results announced"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "lund-global",
+    "name": "Lund University Global Scholarship",
+    "provider": "Lund University",
+    "hostCountry": "SWE",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Merit awards covering part or all of tuition. Mainly for master’s, and for a few bachelor’s programmes.",
+    "officialUrl": "https://www.lunduniversity.lu.se/admissions/bachelors-and-masters-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "funding": "tuition",
+    "covers": [
+      "Part or all of the tuition fee"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE"
+      ],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "2027 dates are not announced yet. Last year’s deadline was 16 February 2026.",
+        "quote": "The deadline to apply was 16 February 2026."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "uppsala-global",
+    "name": "Uppsala University Global Scholarship",
+    "provider": "Uppsala University",
+    "hostCountry": "SWE",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Full tuition for a master’s. Uppsala must be your first choice on universityadmissions.se.",
+    "officialUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+    "funding": "tuition",
+    "covers": [
+      "Full tuition fee"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE"
+      ],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-01-16",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The scholarship application period for students starting a programme in autumn 2027 is 16 January to 1 February 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The scholarship application period for students starting a programme in autumn 2027 is 16 January to 1 February 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "uppsala-anders-wall",
+    "name": "Anders Wall Scholarship",
+    "provider": "Uppsala University and the Beijer Foundation",
+    "hostCountry": "SWE",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Full tuition for a bachelor’s or master’s at Uppsala for citizens of African countries.",
+    "officialUrl": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+    "funding": "tuition",
+    "covers": [
+      "Full tuition fee"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-01-16",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The scholarship application period for students starting a programme in autumn 2027 is 16 January to 1 February 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The scholarship application period for students starting a programme in autumn 2027 is 16 January to 1 February 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "chalmers",
+    "name": "Chalmers Master’s Scholarships",
+    "provider": "Chalmers University of Technology",
+    "hostCountry": "SWE",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "One application covers the scholarships Chalmers runs for fee-paying master’s students.",
+    "officialUrl": "https://www.chalmers.se/scholarships",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE"
+      ],
+      "groups": [
+        "EEA"
+      ],
+      "note": "You must be a fee-paying student, which normally means a citizen from outside the EU, EEA and Switzerland."
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science"
+    ],
+    "fieldsNote": "Master’s programmes at Chalmers.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "Mid-December 2026.",
+        "quote": "The application period is open from mid December until 1 February."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "The application period is open from mid December until 1 February."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "maeci",
+    "name": "Italian Government Scholarships (MAECI)",
+    "provider": "Italian Ministry of Foreign Affairs",
+    "hostCountry": "ITA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For foreign students and Italians living abroad to study in Italy. Apply only through the Study in Italy portal.",
+    "officialUrl": "https://esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri",
+    "funding": "partial",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The list of eligible countries is published with each call."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The 2027/28 call is not published yet. Last year’s deadline was 26 March 2026.",
+        "quote": "Online applications must be received at the latest by 2 p.m. (C.E.T.) on 26th March 2026."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "polimi-merit",
+    "name": "Politecnico di Milano Merit-Based Scholarships",
+    "provider": "Politecnico di Milano",
+    "hostCountry": "ITA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Full tuition waivers for international MSc applicants, some with up to €10,000 a year on top.",
+    "officialUrl": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
+    "funding": "tuition",
+    "covers": [
+      "Full tuition fee waiver",
+      "Up to €10,000 a year for some awards"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For international students. See the call for the exact rules."
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "arts"
+    ],
+    "fieldsNote": "MSc programmes at Politecnico di Milano: engineering, architecture and design.",
+    "languageTest": "required",
+    "languageNote": "A valid English certificate is due by 4 March 2027.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-10-01",
+        "label": "Early-bird admission opens",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "between October 1st 2026 and December 1st 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-01",
+        "label": "Pay the MSc application fee by",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "between October 1st 2026 and December 1st 2026"
+      },
+      {
+        "type": "step",
+        "date": "2027-03-04",
+        "label": "English certificate due (existing applicants only)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "A valid certificate of English language proficiency must be submitted within March 4th, 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "invest-your-talent",
+    "name": "Invest Your Talent in Italy",
+    "provider": "Italian Government and Italian Trade Agency",
+    "hostCountry": "ITA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "English-taught master’s degrees in engineering, IT, management and economics, with an internship at an Italian company.",
+    "officialUrl": "https://investyourtalent.esteri.it/",
+    "funding": "full",
+    "covers": [
+      "Living allowance",
+      "Fee waiver",
+      "Internship"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "ARM",
+        "AZE",
+        "BRA",
+        "COL",
+        "EGY",
+        "ETH",
+        "GHA",
+        "IND",
+        "IDN",
+        "IRN",
+        "KAZ",
+        "MEX",
+        "CHN",
+        "KOR",
+        "TUN",
+        "TUR",
+        "VNM"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "business"
+    ],
+    "fieldsNote": "Engineering, IT, management and economics.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "New call opens",
+        "levels": [],
+        "countries": [],
+        "note": "During 2027. No date announced yet.",
+        "quote": "IL NUOVO BANDO APRE NEL 2027!"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "goi-ies",
+    "name": "Government of Ireland International Education Scholarships",
+    "provider": "Higher Education Authority",
+    "hostCountry": "IRL",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For high-calibre international students on a master’s, postgraduate diploma or PhD in Ireland.",
+    "officialUrl": "https://hea.ie/policy/internationalisation/goi-ies/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For international students. Check the call when it is published."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not announced yet.",
+        "quote": "Information on the 2027 call will be published on this webpage in due course."
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "trinity-empower",
+    "name": "Trinity EMPOWER Government of Ireland PhD Scholarships",
+    "provider": "Trinity College Dublin and Research Ireland",
+    "hostCountry": "IRL",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Up to four years of doctoral research in any discipline, with a Trinity supervisor.",
+    "officialUrl": "https://www.tcd.ie/swsp/courses/postgraduate/structured-phd-programme/swsp-phd-fees-funding--scholarships/trinity-empower-government-of-ireland-phd-scholarships-2027/",
+    "funding": "full",
+    "covers": [
+      "€25,000 a year stipend",
+      "Up to €5,750 a year towards fees",
+      "€3,000 a year for research"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Not stated on the page we read. Non-EU fees may be higher than the fee contribution."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-01-29",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application deadline: 12 noon, Friday 29 January 2027"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "April 2027.",
+        "quote": "Notification of outcomes: April 2027"
+      },
+      {
+        "type": "start",
+        "date": "2027-09-01",
+        "label": "Scholarship starts",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Scholarship commencement: 1 September 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "trinity-global-excellence",
+    "name": "Trinity Global Excellence Scholarships",
+    "provider": "Trinity College Dublin",
+    "hostCountry": "IRL",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Trinity’s main scholarships for international undergraduates and postgraduates.",
+    "officialUrl": "https://www.tcd.ie/study/international/scholarships/undergraduate/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For international students. See the page for each award."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not given on the page we read. Check each award.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "master-mind",
+    "name": "Master Mind Scholarships",
+    "provider": "Flemish Ministry of Education and Training",
+    "hostCountry": "BEL",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "€5,375 or €10,750 a year for a master’s in Flanders or Brussels, plus the lower EEA tuition rate. Apply through your chosen university.",
+    "officialUrl": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "funding": "partial",
+    "covers": [
+      "€5,375 or €10,750 a year",
+      "Tuition reduced to the EEA rate"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The call is open. Each university sets its own deadline.",
+        "quote": "The call for the academic year 2027-2028 is now open."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "iob-icp-connect",
+    "name": "ICP Connect Scholarships at IOB Antwerp",
+    "provider": "VLIR-UOS and University of Antwerp",
+    "hostCountry": "BEL",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Six full scholarships for each Advanced Master at the Institute of Development Policy. Maximum age 45.",
+    "officialUrl": "https://uantwerpen.be/en/about-uantwerp/faculties/institute-of-development-policy/development-studies/master-development-studies/application/vlir-uos-scholarship",
+    "funding": "full",
+    "covers": [
+      "All expenses related to the studies"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "BEN",
+        "BOL",
+        "BFA",
+        "BDI",
+        "CMR",
+        "CUB",
+        "COD",
+        "ECU",
+        "ETH",
+        "GIN",
+        "IDN",
+        "KEN",
+        "MDG",
+        "MAR",
+        "MOZ",
+        "NER",
+        "PER",
+        "PHL",
+        "PSE",
+        "SEN",
+        "ZAF",
+        "TZA",
+        "UGA",
+        "VNM",
+        "ZWE"
+      ],
+      "groups": [],
+      "note": "You must also live in one of the eligible countries."
+    },
+    "fields": [
+      "social"
+    ],
+    "fieldsNote": "Development studies.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not given on the page we read. Check with IOB.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "hungarian-diaspora",
+    "name": "Hungarian Diaspora Scholarship",
+    "provider": "Tempus Public Foundation",
+    "hostCountry": "HUN",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Degree programmes in Hungary for members of the Hungarian diaspora. Needs a recommendation from a diaspora organisation. Other degree levels may be available.",
+    "officialUrl": "https://diasporascholarship.hu/en/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For people with Hungarian heritage who live abroad."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1ST FEBRUARY 2027 Deadline of submitting applications"
+      },
+      {
+        "type": "start",
+        "date": null,
+        "label": "Studies begin",
+        "levels": [],
+        "countries": [],
+        "note": "September 2027.",
+        "quote": "SEPTEMBER 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "turkiye-burslari",
+    "name": "Türkiye Scholarships",
+    "provider": "Presidency for Turks Abroad (YTB)",
+    "hostCountry": "TUR",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "The Turkish government’s main scholarship, which also places you at a university. Age limits: under 21 for bachelor’s, 30 for master’s and 35 for PhD.",
+    "officialUrl": "https://www.turkiyeburslari.gov.tr/calendar",
+    "funding": "full",
+    "covers": [
+      "Financial support",
+      "University placement"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "TUR"
+      ],
+      "groups": [],
+      "note": "People who have lost Turkish citizenship are not eligible."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-01-10",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "The calendar gives the day without a year. The joint IsDB programme on the same system confirms 2027.",
+        "quote": "Application Period January 10 – February 20"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-20",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The calendar gives the day without a year. The joint IsDB programme on the same system confirms 2027.",
+        "quote": "Application Period January 10 – February 20"
+      },
+      {
+        "type": "interview",
+        "date": null,
+        "label": "Interviews",
+        "levels": [],
+        "countries": [],
+        "note": "April to June.",
+        "quote": "Interview Period April – June"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "Early August.",
+        "quote": "Announcement of Results Early August"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "turkiye-isdb",
+    "name": "Türkiye Scholarships – IsDB Joint Programme",
+    "provider": "YTB and the Islamic Development Bank",
+    "hostCountry": "TUR",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "For students from Islamic Development Bank member countries and Muslim communities elsewhere, in fields tied to development goals.",
+    "officialUrl": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128",
+    "funding": "full",
+    "covers": [
+      "Monthly stipend",
+      "Accommodation support",
+      "Tuition",
+      "Health insurance",
+      "Turkish language year",
+      "Round-trip airfare"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "IsDB member countries, and Muslim communities in other countries. See the official list."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-01-10",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application Dates: 10 January – 20 February 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-20",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application Dates: 10 January – 20 February 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "mext-undergraduate",
+    "name": "MEXT Scholarship: Undergraduate Students",
+    "provider": "Government of Japan (MEXT)",
+    "hostCountry": "JPN",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Five years including Japanese language training, seven for medicine and similar courses. You must be under 25.",
+    "officialUrl": "https://studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+    "funding": "full",
+    "covers": [
+      "¥117,000 a month",
+      "Tuition",
+      "Round-trip airfare"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "JPN"
+      ],
+      "groups": [],
+      "note": "You apply through the Japanese embassy or consulate in your own country."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "The embassy sets exams in Japanese, English and other subjects.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Embassy application",
+        "levels": [],
+        "countries": [],
+        "note": "Usually between April and May. Your embassy sets the date.",
+        "quote": "Recruitment for those arriving in Japan next April is made between April and May of the previous year."
+      },
+      {
+        "type": "interview",
+        "date": null,
+        "label": "First screening",
+        "levels": [],
+        "countries": [],
+        "note": "Between May and August.",
+        "quote": "First screening is conducted between May and August by the Japanese Embassies or Consulates General."
+      }
+    ],
+    "cycle": "2028 arrival",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "mext-research",
+    "name": "MEXT Scholarship: Research Students",
+    "provider": "Government of Japan (MEXT)",
+    "hostCountry": "JPN",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For master’s and doctoral study at a Japanese graduate school. You must be under 35.",
+    "officialUrl": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+    "funding": "full",
+    "covers": [
+      "¥143,000 to ¥145,000 a month",
+      "Tuition",
+      "Round-trip airfare"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "JPN"
+      ],
+      "groups": [],
+      "note": "You apply through the Japanese embassy or consulate in your own country."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "The embassy sets exams in Japanese and English.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Embassy application",
+        "levels": [],
+        "countries": [],
+        "note": "Usually between April and May. Your embassy sets the date.",
+        "quote": "is made between April and May of the previous year"
+      },
+      {
+        "type": "interview",
+        "date": null,
+        "label": "First screening",
+        "levels": [],
+        "countries": [],
+        "note": "Between May and July.",
+        "quote": "First screening is conducted between May and July by the Japanese Embassies or Consulates General."
+      }
+    ],
+    "cycle": "2028 arrival",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "adb-jsp",
+    "name": "ADB–Japan Scholarship Program",
+    "provider": "Asian Development Bank and Government of Japan",
+    "hostCountry": "JPN",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Master’s study at 27 institutions in Asia and the Pacific, 17 of them in Japan. You must return home afterwards.",
+    "officialUrl": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Monthly allowance including housing"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "AFG",
+        "ARM",
+        "AZE",
+        "BGD",
+        "BTN",
+        "KHM",
+        "COK",
+        "FSM",
+        "FJI",
+        "GEO",
+        "IND",
+        "IDN",
+        "KAZ",
+        "KIR",
+        "KGZ",
+        "LAO",
+        "MYS",
+        "MDV",
+        "MHL",
+        "MNG",
+        "MMR",
+        "NRU",
+        "NPL",
+        "NIU",
+        "PAK",
+        "PLW",
+        "PNG",
+        "PHL",
+        "WSM",
+        "SLB",
+        "LKA",
+        "TJK",
+        "THA",
+        "TLS",
+        "TON",
+        "TKM",
+        "TUV",
+        "UZB",
+        "VUT",
+        "VNM"
+      ],
+      "groups": [],
+      "note": "You cannot also be a citizen of a developed country."
+    },
+    "fields": [
+      "business",
+      "science",
+      "computing",
+      "engineering",
+      "law",
+      "social"
+    ],
+    "fieldsNote": "Economics, business, science and technology, and other development fields.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Set by each partner university.",
+        "quote": "Request for information and application forms from your choice of a partner institution."
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "oist-phd",
+    "name": "OIST PhD Program",
+    "provider": "Okinawa Institute of Science and Technology",
+    "hostCountry": "JPN",
+    "levels": [
+      "phd"
+    ],
+    "summary": "A fully funded five-year PhD that starts with lab rotations across fields.",
+    "officialUrl": "https://www.oist.jp/admissions/phd-program",
+    "funding": "full",
+    "covers": [
+      "Fully funded for five years"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Nationality is not mentioned on the page."
+    },
+    "fields": [
+      "science",
+      "computing",
+      "engineering"
+    ],
+    "fieldsNote": "Physics, chemistry, maths, computing, marine science, neuroscience, biology and more.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Not given on the page we read.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "gks-undergraduate",
+    "name": "Global Korea Scholarship: Undergraduate",
+    "provider": "Korean Government (NIIED)",
+    "hostCountry": "KOR",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "A year of Korean language training followed by an associate or bachelor’s degree. You must be under 25.",
+    "officialUrl": "https://www.studyinkorea.go.kr/en/plan/scholarship.do",
+    "funding": "full",
+    "covers": [
+      "Airfare",
+      "Language training",
+      "Tuition",
+      "Monthly allowance"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "KOR"
+      ],
+      "groups": [],
+      "note": "You and both parents must not hold Korean citizenship."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application period",
+        "levels": [],
+        "countries": [],
+        "note": "September for the embassy track, September to November for the university track.",
+        "quote": "Embassy Track: September / University Track: September - November"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "December.",
+        "quote": "Final Results NIIED December"
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "gks-graduate",
+    "name": "Global Korea Scholarship: Graduate",
+    "provider": "Korean Government (NIIED)",
+    "hostCountry": "KOR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "A year of Korean language training followed by a master’s or doctorate. You must be under 40 with an average of at least 80%.",
+    "officialUrl": "https://www.studyinkorea.go.kr/en/plan/scholarship.do",
+    "funding": "full",
+    "covers": [
+      "Airfare",
+      "Language training",
+      "Tuition",
+      "Monthly allowance"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "KOR"
+      ],
+      "groups": [],
+      "note": "You and both parents must not hold Korean citizenship."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application period",
+        "levels": [],
+        "countries": [],
+        "note": "February to March. Exact 2027 dates are due to be announced in February.",
+        "quote": "Application Period : February - March"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "June.",
+        "quote": "Final Results NIIED Application Period : June"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "kaist-undergraduate",
+    "name": "KAIST Scholarship: Undergraduate",
+    "provider": "KAIST",
+    "hostCountry": "KOR",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Every admitted international undergraduate gets this scholarship. Tick the box on the admission form.",
+    "officialUrl": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
+    "funding": "full",
+    "covers": [
+      "Tuition for 8 semesters",
+      "KRW 350,000 a month",
+      "Health insurance"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "KOR"
+      ],
+      "groups": [],
+      "note": "For applicants through International Student Admission."
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science",
+      "business"
+    ],
+    "fieldsNote": "Programmes at KAIST.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-10-22",
+        "label": "Early admission deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "September 22 ~ October 22, 2026, 6:00 PM (KST)"
+      },
+      {
+        "type": "opens",
+        "date": "2026-11-10",
+        "label": "Regular admission opens",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "November 10, 2026 ~ January 14, 2027, 6:00 PM (KST)"
+      },
+      {
+        "type": "results",
+        "date": "2027-01-07",
+        "label": "Early admission results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "January 7, 2027, 10:00 AM (KST)"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-14",
+        "label": "Regular admission deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "November 10, 2026 ~ January 14, 2027, 6:00 PM (KST)"
+      },
+      {
+        "type": "interview",
+        "date": "2027-03-03",
+        "label": "Online interview, if needed",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "March 3, 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-25",
+        "label": "Regular admission results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "March 25, 2027, 10:00 AM (KST)"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "kaist-graduate",
+    "name": "KAIST Scholarship: Graduate",
+    "provider": "KAIST",
+    "hostCountry": "KOR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Covers tuition with a monthly stipend for most international graduate students at KAIST. Choose it on the admission form.",
+    "officialUrl": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "Health insurance",
+      "Monthly stipend"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "KOR"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science",
+      "business"
+    ],
+    "fieldsNote": "Programmes at KAIST.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-09-01",
+        "label": "Spring 2027 entry deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Spring 2027 Entry: August 18 – September 1, 2026"
+      },
+      {
+        "type": "opens",
+        "date": "2027-01-07",
+        "label": "Fall 2027 entry opens",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Fall 2027 Entry: January 7 - February 5, 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-05",
+        "label": "Fall 2027 entry deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Fall 2027 Entry: January 7 - February 5, 2027"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "snu-president",
+    "name": "SNU President Fellowship",
+    "provider": "Seoul National University",
+    "hostCountry": "KOR",
+    "levels": [
+      "phd"
+    ],
+    "summary": "For faculty members at universities in developing countries who do not yet have a PhD.",
+    "officialUrl": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application",
+    "funding": "full",
+    "covers": [
+      "Tuition for up to 6 semesters",
+      "KRW 1.5 to 2 million a month",
+      "Round-trip airfare",
+      "Health insurance"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "KOR"
+      ],
+      "groups": [],
+      "note": "Priority for developing countries in Asia, Africa and South America."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application period",
+        "levels": [],
+        "countries": [],
+        "note": "Same as SNU’s international admission period each semester.",
+        "quote": "During admission period for international students every semester"
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "snu-gsfs",
+    "name": "SNU Graduate Scholarship for Excellent Foreign Students",
+    "provider": "Seoul National University",
+    "hostCountry": "KOR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "About 20 awards each semester at participating colleges of Seoul National University.",
+    "officialUrl": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application",
+    "funding": "full",
+    "covers": [
+      "Tuition for up to 4 semesters",
+      "At least KRW 500,000 a month"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The list of eligible countries changes every semester."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application period",
+        "levels": [],
+        "countries": [],
+        "note": "Same as SNU’s international admission period each semester.",
+        "quote": "During admission period for international students every semester"
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "schwarzman",
+    "name": "Schwarzman Scholars",
+    "provider": "Tsinghua University",
+    "hostCountry": "CHN",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A master’s programme at Tsinghua University in Beijing for future leaders aged 18 to 28.",
+    "officialUrl": "https://www.schwarzmanscholars.org/admissions/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Chinese citizens apply through a separate system with different dates."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "TOEFL 100, IELTS 7, Cambridge 185 or Duolingo 130, unless you studied in English.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": null,
+        "label": "US and global applications open",
+        "levels": [],
+        "countries": [],
+        "note": "April 2027.",
+        "quote": "Application Period: Apr 2027 - Sep 2027"
+      },
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "US and global deadline",
+        "levels": [],
+        "countries": [],
+        "note": "September 2027. No exact day announced yet.",
+        "quote": "Application Period: Apr 2027 - Sep 2027"
+      },
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Deadline for applicants from China",
+        "levels": [],
+        "countries": [],
+        "note": "May 2027. No exact day announced yet.",
+        "quote": "Application Period: Mar 2027 - May 2027"
+      },
+      {
+        "type": "start",
+        "date": null,
+        "label": "Programme begins",
+        "levels": [],
+        "countries": [],
+        "note": "August 2028.",
+        "quote": "Program Begins: Aug 2028"
+      }
+    ],
+    "cycle": "2028/29",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "yenching",
+    "name": "Yenching Academy Fellowship",
+    "provider": "Peking University",
+    "hostCountry": "CHN",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A master’s in China studies at Peking University with a generous fellowship for all scholars.",
+    "officialUrl": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Accommodation",
+      "Monthly stipend",
+      "Round-trip travel",
+      "Field study"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Applicants from the Chinese Mainland, Hong Kong, Macao and Taiwan have separate procedures."
+    },
+    "fields": [
+      "social",
+      "arts",
+      "law",
+      "business"
+    ],
+    "fieldsNote": "China studies.",
+    "languageTest": "required",
+    "languageNote": "IELTS 7.0 or equivalent, unless you are a native speaker or hold a degree taught in English.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-09-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "We accept applications for the 2027 cohort of Yenching Scholars starting September 1, 2026."
+      },
+      {
+        "type": "deadline",
+        "date": "2026-11-30",
+        "label": "International deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application deadline: November 30, 2026 (9:00 am Beijing time)."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-08",
+        "label": "Hong Kong, Macao and Taiwan deadline",
+        "levels": [],
+        "countries": [
+          "HKG",
+          "MAC",
+          "TWN"
+        ],
+        "note": "",
+        "quote": "Application deadline:January 8, 2027 (12:00 noon Beijing time)"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "nanyang-president",
+    "name": "Nanyang President’s Graduate Scholarship",
+    "provider": "Nanyang Technological University",
+    "hostCountry": "SGP",
+    "levels": [
+      "phd"
+    ],
+    "summary": "NTU’s top PhD scholarship, for up to four years. Shortlisted candidates are nominated and interviewed.",
+    "officialUrl": "https://www.ntu.edu.sg/admissions/graduate/scholarships/npgs",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Monthly stipend",
+      "Conference allowance"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "IELTS, TOEFL, GRE or similar where applicable.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-11-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "will be from 1 November 2026 to 31 December 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-30",
+        "label": "Deadline for the National Institute of Education",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "from 2 November 2026 to 30 December 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-12-31",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "will be from 1 November 2026 to 31 December 2026"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "ntu-provost",
+    "name": "NTU Provost Graduate Award",
+    "provider": "Nanyang Technological University",
+    "hostCountry": "SGP",
+    "levels": [
+      "phd"
+    ],
+    "summary": "For PhD students with outstanding results and research potential. By nomination, for up to four years.",
+    "officialUrl": "https://www.ntu.edu.sg/admissions/graduate/scholarships/pga",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "S$4,300 a month for international students",
+      "Conference allowance"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "IELTS, TOEFL, GRE or similar where applicable.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "2027/28 dates are not on the page we read.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "malaysia-international",
+    "name": "Malaysia International Scholarship (MIS)",
+    "provider": "Ministry of Higher Education Malaysia",
+    "hostCountry": "MYS",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For top international graduates to do postgraduate study at leading Malaysian universities.",
+    "officialUrl": "https://biasiswa.mohe.gov.my/INTER/index.php",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "MYS"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The next round is not announced yet.",
+        "quote": "The application for the 2026/2027 academic year is now closed."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2026-12-31"
+  }
+]

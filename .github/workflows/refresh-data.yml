@@ -1,0 +1,88 @@
+# Checks official pages every day and opens a pull request when dates change. It never merges.
+name: Refresh scholarship data
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+env:
+  BRANCH: data/refresh
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Continue the open pull request, or start a new branch
+        id: pr
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          if [ -n "$number" ]; then
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit origin/main
+          else
+            git checkout -B "$BRANCH"
+          fi
+
+      - name: Restore what was seen last time
+        uses: actions/cache/restore@v6
+        with:
+          path: .scrape/state.json
+          key: scrape-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: scrape-state-
+
+      - run: npm ci
+      - run: npm run scrape
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+
+      # A pull request opened by this job does not start CI by itself, so test here.
+      - run: npm test
+      - run: npm run build
+
+      - name: Open or update the pull request
+        env:
+          NUMBER: ${{ steps.pr.outputs.number }}
+        run: |
+          cat .scrape/report.md >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- data/scholarships.json; then
+            echo 'No changes.'
+            exit 0
+          fi
+          git add data/scholarships.json
+          git commit -m 'Update scholarship dates from official pages'
+          git push --force origin "$BRANCH"
+          if [ -n "$NUMBER" ]; then
+            gh pr comment "$NUMBER" --body-file .scrape/report.md
+          else
+            gh pr create --base main --head "$BRANCH" --title 'Review updated scholarship dates' --body-file .scrape/report.md
+          fi
+
+      # Last, so that pages count as seen only once their changes are safely in a pull request.
+      - uses: actions/cache/save@v6
+        with:
+          path: .scrape/state.json
+          key: scrape-state-${{ github.run_id }}-${{ github.run_attempt }}
