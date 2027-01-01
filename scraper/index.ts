@@ -128,7 +128,7 @@ for (const { id } of due) {
     const { result, usage } = await extract(scholarship, relevantText(page, MAX_PAGE_CHARS), today);
     tokens += usage.tokens;
     if (!result.about_this_scholarship) throw new Error('the page no longer seems to describe this scholarship');
-    const { dates, problems } = checkDates(result, page, today);
+    const { dates, problems } = checkDates(result, page, today, scholarship.dates);
     const merged = mergeDates(scholarship, dates, result.cycle, page, today);
     entry.changes = merged.changes;
     entry.problems = problems;

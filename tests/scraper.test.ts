@@ -5,7 +5,7 @@ import { assertRealPage, BlockedError } from '../scraper/fetch.ts';
 import { mergeDates } from '../scraper/merge.ts';
 import { renderReport } from '../scraper/report.ts';
 import { htmlToText, relevantText } from '../scraper/text.ts';
-import { checkDates, quoteContainsDate } from '../scraper/validate.ts';
+import { checkDates, quoteContainsDate, weekdayFits } from '../scraper/validate.ts';
 
 const TODAY = '2027-01-05';
 const PAGE = htmlToText(`<html><head><title>Example Award</title><script>var deadline = "1 May 2027"</script></head><body>
@@ -82,6 +82,43 @@ describe('checkDates', () => {
     const result = checkDates(extraction(found('opens', '2027-03-15', '15 March 2027'), found('deadline', '2027-02-01', '1 February 2027')), PAGE, TODAY);
     expect(result.dates).toHaveLength(2);
     expect(result.problems).toHaveLength(1);
+  });
+});
+
+describe('weekdayFits', () => {
+  it.each([
+    ['Tuesday 20 October', '2026-10-20', true],
+    ['Tuesday 20 October', '2027-10-20', false],
+    ['20 October', '2027-10-20', null],
+    ['from Monday 4 to Friday 8 January', '2027-01-08', true],
+  ])('%s → %s is %s', (quote, date, expected) => expect(weekdayFits(quote, date)).toBe(expected));
+});
+
+// Mistakes from the first scheduled run, 1 January 2027, with the wording of the real pages.
+describe('mistakes the model has made', () => {
+  const check = (entry: ExtractedDate, page: string, ...have: Scholarship['dates']) => checkDates(extraction(entry), page, '2027-01-01', have);
+
+  it('rejects a closed deadline moved to next year, by its weekday', () => {
+    const quote = 'The closing date for applications was 16:00 BST on Tuesday 20 October.';
+    const result = check(found('deadline', '2027-10-20', quote), quote);
+    expect(result.dates).toEqual([]);
+    expect(result.problems[0]).toContain('weekday');
+    expect(check(found('deadline', '2026-10-20', quote), quote).dates).toHaveLength(1);
+  });
+  it('does not add a date without a year, and says what we list', () => {
+    const quote = '18 October (1st committee, results before January 20)';
+    const result = check(found('deadline', '2027-10-18', quote), quote, known('deadline', '2026-10-18', quote));
+    expect(result.dates).toEqual([]);
+    expect(result.problems[0]).toContain('We list 2026-10-18');
+    expect(check(found('deadline', '2027-10-18', quote), quote).problems[0]).toContain('by hand');
+  });
+  it('accepts a date without a year that we already list', () => {
+    const quote = 'The deadline is 14 April';
+    expect(check(found('deadline', '2027-04-14', quote), quote, known('deadline', '2027-04-14', quote))).toMatchObject({ problems: [], dates: [{ date: '2027-04-14' }] });
+  });
+  it.each(['Housing application deadline', 'Enrolment deadline (Round 1)', 'Nomination files submission deadline'])('does not treat "%s" as a deadline for applying', (label) => {
+    const quote = 'by 1 May 2027';
+    expect(check({ ...found('deadline', '2027-05-01', quote), label }, quote).dates).toMatchObject([{ type: 'step' }]);
   });
 });
 
