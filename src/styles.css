@@ -208,7 +208,7 @@ h3 span { color: var(--muted); font-weight: 400; }
 .active button:not(.link) { border: 0; border-radius: 999px; padding: 0.25rem 0.75rem; background: var(--accent); color: var(--on-accent); font-size: 0.88rem; }
 .active button:not(.link):hover { opacity: 0.85; }
 
-.tabs { display: flex; gap: 0.1rem; margin-top: 0.9rem; padding: 0.2rem; border-radius: 10px; background: var(--soft); }
+.tabs { display: flex; flex-wrap: wrap; gap: 0.1rem; margin-top: 0.9rem; padding: 0.2rem; border-radius: 10px; background: var(--soft); }
 .tabs button { flex: 1 0 auto; border: 0; border-radius: 8px; padding: 0.35rem 0.25rem; background: none; color: var(--muted); font-size: 0.86rem; white-space: nowrap; }
 .tabs button:hover { color: var(--ink); }
 .tabs button[aria-pressed='true'] { background: var(--panel); color: var(--ink); font-weight: 650; box-shadow: 0 1px 4px rgb(0 0 0 / 0.14); }
