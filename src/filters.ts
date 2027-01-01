@@ -89,6 +89,21 @@ export function status(scholarship: Scholarship, today: string, audience: Audien
   return last ? { state: 'closed', deadline: last } : { state: 'unknown' };
 }
 
+/** Sorts by what needs attention first: closing soonest, then opening next, then no exact date, then closed. */
+export function byDeadline(today: string, audience: Audience = EVERYONE) {
+  const rank = { open: 0, upcoming: 1, unknown: 2, closed: 3 };
+  const key = (item: Scholarship): [number, string] => {
+    const now = status(item, today, audience);
+    const date = now.state === 'open' ? now.deadline.date : now.state === 'upcoming' ? now.opens.date : null;
+    return [rank[now.state], date ?? ''];
+  };
+  return (a: Scholarship, b: Scholarship) => {
+    const [rankA, dateA] = key(a);
+    const [rankB, dateB] = key(b);
+    return rankA - rankB || dateA.localeCompare(dateB) || a.name.localeCompare(b.name);
+  };
+}
+
 function matchesDeadline(scholarship: Scholarship, filters: Filters, today: string): boolean {
   if (filters.deadline === 'any') return true;
   if (filters.deadline.startsWith('month-')) {

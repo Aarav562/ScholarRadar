@@ -25,11 +25,12 @@ export function ScholarshipDetail({ scholarship: item, nationality, today, onBac
 
   return (
     <article>
-      <button type="button" className="link" onClick={onBack}>← {countryName(item.hostCountry)}</button>
+      <button type="button" className="link back" onClick={onBack}>← {countryName(item.hostCountry)}</button>
       <h2 className="title" tabIndex={-1}>{item.name}</h2>
       <p className="muted">{item.provider}</p>
       <p className={`status big ${soon ? 'soon' : now.state}`}>{statusText(now)}</p>
       <p>{item.summary}</p>
+      <a className="primary" href={item.officialUrl} target="_blank" rel="noreferrer">Open official page ↗</a>
 
       <h3>Important dates{item.cycle && <span> for {item.cycle}</span>}</h3>
       <ol className="dates">
@@ -77,7 +78,6 @@ export function ScholarshipDetail({ scholarship: item, nationality, today, onBac
         </dd>
       </dl>
 
-      <a className="primary" href={item.officialUrl} target="_blank" rel="noreferrer">Open official page ↗</a>
       <p className="muted small">
         We last confirmed these details on {formatDate(item.confirmedOn)}. Dates can change, so check the official page before you apply.
       </p>

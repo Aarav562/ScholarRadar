@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { scholarship as schema, type ImportantDate, type Scholarship } from '../shared/schema.ts';
-import { eligibility, localToday, matches, NO_FILTERS, status } from '../src/filters.ts';
+import { byDeadline, eligibility, localToday, matches, NO_FILTERS, status } from '../src/filters.ts';
 
 const TODAY = '2027-01-10';
 
@@ -112,4 +112,14 @@ describe('schema', () => {
 
 it('uses the local calendar day', () => {
   expect(localToday(new Date(2027, 0, 5, 23, 59))).toBe('2027-01-05');
+});
+
+it('sorts by what needs attention first', () => {
+  const closed = make({ name: 'closed', dates: [date('deadline', '2026-12-01')] });
+  const unknown = make({ name: 'unknown', dates: [date('deadline', null)] });
+  const upcoming = make({ name: 'upcoming', dates: [date('opens', '2027-02-01'), date('deadline', '2027-02-02')] });
+  const later = make({ name: 'later', dates: [date('deadline', '2027-06-01')] });
+  const sooner = make({ name: 'sooner', dates: [date('deadline', '2027-02-01')] });
+  const order = [closed, unknown, upcoming, later, sooner].sort(byDeadline(TODAY)).map((item) => item.name);
+  expect(order).toEqual(['sooner', 'later', 'upcoming', 'unknown', 'closed']);
 });
