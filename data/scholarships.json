@@ -1247,6 +1247,15 @@
         "quote": "1 May 2027 1 July 2027"
       },
       {
+        "type": "results",
+        "date": "2027-07-01",
+        "label": "Offers made by (round 3)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 May 2027 | 1 July 2027"
+      },
+      {
         "type": "deadline",
         "date": "2027-08-01",
         "label": "Apply by (round 4)",
@@ -1254,10 +1263,19 @@
         "countries": [],
         "note": "",
         "quote": "1 August 2027 1 October 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-10-01",
+        "label": "Offers made by (round 4)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 August 2027 | 1 October 2027"
       }
     ],
     "cycle": "2027",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "kas-international",
@@ -1410,10 +1428,19 @@
         "countries": [],
         "note": "For grants starting the following April. The page gives the day without a year.",
         "quote": "1 October"
+      },
+      {
+        "type": "start",
+        "date": "2028-04-01",
+        "label": "Scholarship starts",
+        "levels": [],
+        "countries": [],
+        "note": "For applications by 1 October 2027. The page gives the day without the year.",
+        "quote": "for grants beginning in the summer semester (1 April) of the next year"
       }
     ],
     "cycle": "2028",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "eiffel",
@@ -1523,6 +1550,24 @@
         "quote": "From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
       },
       {
+        "type": "results",
+        "date": "2027-01-21",
+        "label": "Arts and humanities shortlist from",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Shortlist results : From 21 January 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-01-27",
+        "label": "Science shortlist from",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Shortlist results : From 27 January 2027"
+      },
+      {
         "type": "interview",
         "date": "2027-02-15",
         "label": "Arts and humanities tests begin",
@@ -1560,7 +1605,7 @@
       }
     ],
     "cycle": "2027",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "paris-saclay-masters",
@@ -1674,6 +1719,28 @@
         "quote": "January 13, 2027 (results in April)"
       },
       {
+        "type": "results",
+        "date": "2027-01-20",
+        "label": "Master’s results before (1st committee)",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "18 October (1st committee, results before January 20)"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-02",
+        "label": "Master’s results before (2nd committee)",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "The page gives the day without the year.",
+        "quote": "29 November (2nd committee, results before March 2)"
+      },
+      {
         "type": "deadline",
         "date": "2027-04-01",
         "label": "Undergraduate deadline (French schools)",
@@ -1686,7 +1753,7 @@
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "nl-scholarship",
@@ -1954,10 +2021,19 @@
         "countries": [],
         "note": "",
         "quote": "your application needs to be complete by 14 February 2027 23:59 CET at the latest"
+      },
+      {
+        "type": "start",
+        "date": "2027-09-01",
+        "label": "Master’s programme starts",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "starting 1 September 2027"
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "groningen-eric-bleumink",
