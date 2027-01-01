@@ -78,7 +78,18 @@ jobs:
           if [ -n "$NUMBER" ]; then
             gh pr comment "$NUMBER" --body-file .scrape/report.md
           else
-            gh pr create --base main --head "$BRANCH" --title 'Review updated scholarship dates' --body-file .scrape/report.md
+            if ! error=$(gh pr create --base main --head "$BRANCH" --title 'Review updated scholarship dates' --body-file .scrape/report.md 2>&1); then
+              echo "$error"
+              if [[ "$error" == *'not permitted to create'* ]]; then
+                message="GitHub Actions may not open pull requests yet. In Settings > Actions > General > Workflow permissions, tick 'Allow GitHub Actions to create and approve pull requests', save, and run this workflow again."
+              else
+                message="The dates were saved to the $BRANCH branch, but the pull request could not be opened. The log of this step says why."
+              fi
+              echo "::error title=Could not open the pull request::$message"
+              printf '\n> [!CAUTION]\n> %s\n' "$message" >> "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            echo "$error"
           fi
 
       # Last, so that pages count as seen only once their changes are safely in a pull request.
