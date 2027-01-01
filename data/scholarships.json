@@ -168,10 +168,21 @@
         "countries": [],
         "note": "September or October 2027.",
         "quote": "Please note that this opportunity is for study in the UK beginning in September/October 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-10-20",
+        "label": "Application deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "Closing date for applications was 16:00 BST on Tuesday 20 October 2027.",
+        "quote": "The closing date for applications was 16:00 BST on Tuesday 20 October."
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "commonwealth-shared",
@@ -337,10 +348,21 @@
         "countries": [],
         "note": "September or October 2027.",
         "quote": "Please note that this opportunity is for study in the UK beginning in September/October 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-10-20",
+        "label": "Application deadline",
+        "levels": [
+          "phd"
+        ],
+        "countries": [],
+        "note": "The closing date for applications was 16:00 BST on Tuesday 20 October for the 2027/28 academic year.",
+        "quote": "The closing date for applications was 16:00 BST on Tuesday 20 October."
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "gates-cambridge",
@@ -959,10 +981,32 @@
         "countries": [],
         "note": "February to April 2027.",
         "quote": "Results will be released on a rolling basis throughout the months of February – April."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-05-01",
+        "label": "Housing application deadline (after award decisions)",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "The deadline to apply for housing is May 1."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-12-02",
+        "label": "International Scholars Program application deadline (extended)",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "By December 2 (deadline extended): Submit your completed International Scholars Program application"
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "mccall-macbain",
@@ -1229,6 +1273,15 @@
         "quote": "1 February 2027 1 April 2027"
       },
       {
+        "type": "deadline",
+        "date": "2027-03-01",
+        "label": "Enrolment deadline (Domestic, Round 1)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 March"
+      },
+      {
         "type": "results",
         "date": "2027-04-01",
         "label": "Offers made by (round 2)",
@@ -1248,16 +1301,43 @@
       },
       {
         "type": "deadline",
+        "date": "2027-06-01",
+        "label": "Enrolment deadline (Domestic, Round 4)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 June"
+      },
+      {
+        "type": "results",
+        "date": "2027-07-01",
+        "label": "Scholarship offer date (Round 3)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 July 2027"
+      },
+      {
+        "type": "deadline",
         "date": "2027-08-01",
         "label": "Apply by (round 4)",
         "levels": [],
         "countries": [],
         "note": "",
         "quote": "1 August 2027 1 October 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-10-01",
+        "label": "Scholarship offer date (Round 4)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "1 October 2027"
       }
     ],
-    "cycle": "2027",
-    "confirmedOn": "2026-12-31"
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "kas-international",
@@ -1410,10 +1490,22 @@
         "countries": [],
         "note": "For grants starting the following April. The page gives the day without a year.",
         "quote": "1 October"
+      },
+      {
+        "type": "start",
+        "date": "2028-04-01",
+        "label": "Scholarship start",
+        "levels": [
+          "graduate",
+          "phd"
+        ],
+        "countries": [],
+        "note": "Year inferred from cycle; grants begin in the summer semester starting 1 April of the next year.",
+        "quote": "1 April"
       }
     ],
-    "cycle": "2028",
-    "confirmedOn": "2026-12-31"
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "eiffel",
@@ -1523,6 +1615,24 @@
         "quote": "From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
       },
       {
+        "type": "step",
+        "date": "2027-01-21",
+        "label": "Shortlist results (Arts & Humanities)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Shortlist results : From 21 January 2027"
+      },
+      {
+        "type": "step",
+        "date": "2027-01-27",
+        "label": "Shortlist results (Sciences)",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Shortlist results : From 27 January 2027"
+      },
+      {
         "type": "interview",
         "date": "2027-02-15",
         "label": "Arts and humanities tests begin",
@@ -1559,8 +1669,8 @@
         "quote": "From 26 March 2027"
       }
     ],
-    "cycle": "2027",
-    "confirmedOn": "2026-12-31"
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "paris-saclay-masters",
@@ -1674,6 +1784,28 @@
         "quote": "January 13, 2027 (results in April)"
       },
       {
+        "type": "results",
+        "date": "2027-01-20",
+        "label": "Results for master 1st committee deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "results before January 20"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-02",
+        "label": "Results for master 2nd committee deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "results before March 2"
+      },
+      {
         "type": "deadline",
         "date": "2027-04-01",
         "label": "Undergraduate deadline (French schools)",
@@ -1683,10 +1815,32 @@
         "countries": [],
         "note": "",
         "quote": "April 1st, 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-10-18",
+        "label": "Master programme deadline (1st committee)",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "Year inferred from academic year 2027/28",
+        "quote": "18 October"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-11-29",
+        "label": "Master programme deadline (2nd committee)",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "Year inferred from academic year 2027/28",
+        "quote": "29 November"
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "nl-scholarship",
@@ -1954,10 +2108,21 @@
         "countries": [],
         "note": "",
         "quote": "your application needs to be complete by 14 February 2027 23:59 CET at the latest"
+      },
+      {
+        "type": "start",
+        "date": "2027-09-01",
+        "label": "Master's programme start",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "starting 1 September 2027"
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "groningen-eric-bleumink",
@@ -2078,6 +2243,17 @@
         "quote": "Only applications submitted before 1 December in both Studielink and the Progress Portal will be considered for nomination."
       },
       {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Nomination files submission deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "Nomination files must be sent to the EBF committee before 1 February 2027.",
+        "quote": "Nomination files are sent by the Admission Office to the EBF committee before 1 February"
+      },
+      {
         "type": "results",
         "date": "2027-02-28",
         "label": "Outcome by",
@@ -2085,10 +2261,21 @@
         "countries": [],
         "note": "The page gives the day without the year.",
         "quote": "will inform all nominees of the outcome of the selection procedure before 1 March"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-01",
+        "label": "Selection results notification",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "The EBF selection committee will inform all nominees of the outcome before 1 March 2027.",
+        "quote": "will inform all nominees of the outcome of the selection procedure before 1 March"
       }
     ],
     "cycle": "2027/28",
-    "confirmedOn": "2026-12-31"
+    "confirmedOn": "2027-01-01"
   },
   {
     "id": "swiss-excellence",
