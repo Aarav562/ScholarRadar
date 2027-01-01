@@ -4,7 +4,7 @@ import type { Scholarship } from '../shared/schema.ts';
 import { CountryPanel } from './CountryPanel.tsx';
 import { ALL_COUNTRIES, countryName } from './countries.ts';
 import { FilterPanel } from './FilterPanel.tsx';
-import { countActive, localToday, matches, NO_FILTERS, type Filters } from './filters.ts';
+import { countActive, eligibility, localToday, matches, NO_FILTERS, type Filters } from './filters.ts';
 import { ScholarshipDetail } from './ScholarshipDetail.tsx';
 import { useTheme } from './useTheme.ts';
 
@@ -67,7 +67,7 @@ export function App() {
   const query = search.trim().toLowerCase();
   const listed = useMemo(
     () =>
-      ALL_COUNTRIES.filter(({ code, name }) => (query ? name.toLowerCase().includes(query) : counts.has(code))).sort(
+      ALL_COUNTRIES.filter(({ name }) => (name.toLowerCase().includes(query))).sort(
         (a, b) => Number(counts.has(b.code)) - Number(counts.has(a.code)),
       ),
     [query, counts],
@@ -122,13 +122,18 @@ export function App() {
             onOpen={(id) => go(country, id)}
             onBack={() => go()}
             onClear={() => setFilters(NO_FILTERS)}
+            abroad={SCHOLARSHIPS.filter((item) => item.hostCountry !== country && eligibility(item, country) === 'yes').length}
+            onAbroad={() => {
+              setFilters({ ...NO_FILTERS, nationality: country });
+              go();
+            }}
           />
         ) : (
           <div>
             <h2 className="title" tabIndex={-1}>Where do you want to study?</h2>
             <p className="muted" role="status">
               {visible.length} scholarship{visible.length === 1 ? '' : 's'} in {counts.size} {counts.size === 1 ? 'country' : 'countries'}
-              {active > 0 && ' match your filters'}. Pick one here or on the globe.
+              {active > 0 && ' match your filters'}. Pick any country here or on the globe.
             </p>
             <input type="search" placeholder="Search countries" aria-label="Search countries" value={search} onChange={(e) => setSearch(e.target.value)} />
             {visible.length === 0 && !query && (
@@ -138,7 +143,7 @@ export function App() {
             <ul className="countries">
               {listed.map(({ code }) => (
                 <li key={code}>
-                  <a href={`#/${code}`}>{countryName(code)}<span>{counts.get(code) ?? 0}</span></a>
+                  <a href={`#/${code}`}>{countryName(code)}{counts.has(code) && <span>{counts.get(code)}</span>}</a>
                 </li>
               ))}
             </ul>

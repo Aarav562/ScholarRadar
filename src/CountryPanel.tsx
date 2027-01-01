@@ -13,9 +13,12 @@ interface Props {
   onOpen: (id: string) => void;
   onBack: () => void;
   onClear: () => void;
+  /** How many scholarships in other countries are open to this country's citizens. */
+  abroad: number;
+  onAbroad: () => void;
 }
 
-export function CountryPanel({ country, scholarships, total, filters, today, onOpen, onBack, onClear }: Props) {
+export function CountryPanel({ country, scholarships, total, filters, today, onOpen, onBack, onClear, abroad, onAbroad }: Props) {
   const levels = LEVELS.filter((level) => filters.levels.length === 0 || filters.levels.includes(level));
 
   return (
@@ -23,7 +26,7 @@ export function CountryPanel({ country, scholarships, total, filters, today, onO
       <button type="button" className="link" onClick={onBack}>← All countries</button>
       <h2 className="title" tabIndex={-1}>{countryName(country)}</h2>
 
-      {total === 0 && <p className="empty">We don’t list any scholarships here yet. Shaded countries on the globe have some.</p>}
+      {total === 0 && <p className="empty">We haven’t found a scholarship for studying here that an official page confirms.</p>}
       {total > 0 && scholarships.length === 0 && (
         <div className="empty">
           <p>{total === 1 ? 'The one scholarship here doesn’t match your filters.' : `None of the ${total} scholarships here match your filters.`}</p>
@@ -58,6 +61,14 @@ export function CountryPanel({ country, scholarships, total, filters, today, onO
           </section>
         );
       })}
+
+      {abroad > 0 && (
+        <section className="level abroad">
+          <h3>From {countryName(country)}?</h3>
+          <p className="muted">{abroad} scholarship{abroad === 1 ? '' : 's'} in other countries {abroad === 1 ? 'is' : 'are'} open to you.</p>
+          <button type="button" className="link" onClick={onAbroad}>Show scholarships abroad →</button>
+        </section>
+      )}
     </div>
   );
 }
