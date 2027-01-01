@@ -35,7 +35,7 @@ A GitHub Action checks the pages:
 
 1. It fetches each page about once a week. It obeys `robots.txt` and leaves alone sites that refuse bots.
 2. Changed pages go to `gpt-oss-120b` on Groq, which lists the dates and the exact wording behind each one.
-3. A date is dropped unless that wording is on the page and contains the date.
+3. A date is dropped unless that wording is on the page and contains the date. It is also dropped when the weekday does not match. New dates printed without a year are listed in the report for you to check, not added.
 4. Differences go into a pull request that shows the old value, new value and source. **Nothing changes on the site until someone merges it.**
 
 The scraper updates dates only. Funding, eligibility and new scholarships are edited by hand.

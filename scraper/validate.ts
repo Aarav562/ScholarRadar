@@ -1,3 +1,4 @@
+import type { ImportantDate } from '../shared/schema.ts';
 import { MONTHS } from '../src/labels.ts';
 import type { Extraction, ExtractedDate } from './extract.ts';
 
@@ -30,6 +31,16 @@ export function quoteContainsDate(quote: string, date: string): boolean {
   return !years || years.includes(String(year));
 }
 
+const WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+
+/** Whether the weekdays named in the quote include the date's own. null when the quote names none. */
+export function weekdayFits(quote: string, date: string): boolean | null {
+  const named = WEEKDAYS.filter((day) => new RegExp(`\\b${day}\\b`).test(normalise(quote)));
+  return named.length ? named.includes(WEEKDAYS[new Date(`${date}T00:00:00Z`).getUTCDay()]!) : null;
+}
+
+const hasYear = (quote: string) => /(?<!\d)20\d\d(?!\d)/.test(quote);
+
 export interface Checked {
   dates: ExtractedDate[];
   /** Why dates were rejected, for the report. */
@@ -40,10 +51,13 @@ export interface Checked {
 const ELIGIBILITY = /\bconferred\b|\bborn\b|date of birth|years of age|years old|\bas of\b/i;
 const EVENT = /webinar|info(rmation)? session|open day|q&a/i;
 
+/** Real due dates, but not for applying. They are kept as "step", so they never make a scholarship look open. */
+const NOT_FOR_APPLYING = /\b(housing|accommodation|enrol\w*|nominat\w*)\b/i;
+
 const YEAR_MS = 365 * 86_400_000;
 
-/** Keeps only the dates that the page itself supports. */
-export function checkDates(extraction: Extraction, pageText: string, today: string): Checked {
+/** Keeps only the dates that the page itself supports. `known` is what we already list. */
+export function checkDates(extraction: Extraction, pageText: string, today: string, known: readonly ImportantDate[] = []): Checked {
   const page = normalise(pageText);
   const problems: string[] = [];
   const dates = extraction.dates.filter((entry) => {
@@ -58,8 +72,15 @@ export function checkDates(extraction: Extraction, pageText: string, today: stri
     if ((entry.type === 'deadline' || entry.type === 'step') && ELIGIBILITY.test(entry.quote)) return reject('an eligibility rule, not a due date');
     if (!quoteContainsDate(entry.quote, entry.date)) return reject('the quote does not contain this date');
     if (Math.abs(Date.parse(entry.date) - Date.parse(today)) > 2 * YEAR_MS) return reject('more than two years away');
+    const weekday = weekdayFits(entry.quote, entry.date);
+    if (weekday === false) return reject('the weekday on the page does not match, so the year is probably wrong');
+    // The model works out missing years, and gets some wrong. A matching weekday settles the year.
+    if (!hasYear(entry.quote) && weekday === null && !known.some(({ date }) => date === entry.date)) {
+      const other = known.find(({ date }) => date?.slice(5) === entry.date!.slice(5));
+      return reject(`the page gives no year. ${other ? `We list ${other.date}.` : 'Add it by hand if it is right.'}`);
+    }
     return true;
-  });
+  }).map((entry) => (entry.type === 'deadline' && NOT_FOR_APPLYING.test(entry.label) ? { ...entry, type: 'step' as const } : entry));
 
   const exact = (type: ExtractedDate['type']) => dates.flatMap((entry) => (entry.type === type && entry.date ? [entry.date] : [])).sort();
   const opens = exact('opens')[0];
