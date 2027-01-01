@@ -1,31 +1,30 @@
 /**
- * Writes src/map.json: the light 110m world map, plus the small countries it leaves out, taken from the 50m map.
- * The full 50m map froze the page for many seconds while it was turned into 3D shapes.
+ * Writes src/map.json: a detailed world map, lightly simplified, with ISO alpha-3 codes as ids.
  * Run with: npm run build:map
  */
 import { readFileSync, writeFileSync } from 'node:fs';
-import type { MultiPolygon, Polygon, Position } from 'geojson';
-import { feature } from 'topojson-client';
+import iso from 'i18n-iso-countries';
+import { quantize } from 'topojson-client';
+import { presimplify, simplify } from 'topojson-simplify';
 import type { GeometryCollection, Topology } from 'topojson-specification';
 
-function load(detail: '110m' | '50m') {
-  const file = new URL(`../node_modules/world-atlas/countries-${detail}.json`, import.meta.url);
-  const topology = JSON.parse(readFileSync(file, 'utf8')) as Topology<{ countries: GeometryCollection<{ name: string }> }>;
-  return feature(topology, topology.objects.countries).features;
+/** Shapes the source map leaves without a code. */
+const CODES: Record<string, string> = { Kosovo: 'XKK', Somaliland: 'SOM', 'N. Cyprus': 'CYP' };
+
+const file = new URL('../node_modules/world-atlas/countries-50m.json', import.meta.url);
+const source = JSON.parse(readFileSync(file, 'utf8')) as Topology<{ countries: GeometryCollection<{ name: string }> }>;
+
+// Detail smaller than about 0.05 degrees is invisible even at full zoom.
+const light = simplify(presimplify(source), 0.0025);
+const map = quantize(light, 30_000) as typeof source;
+map.objects = { countries: map.objects.countries };
+for (const shape of map.objects.countries.geometries) {
+  const { name } = shape.properties as { name: string };
+  shape.id = CODES[name] ?? (shape.id === undefined ? undefined : iso.numericToAlpha3(String(shape.id)));
+  delete shape.properties;
 }
 
-const light = load('110m');
-const known = new Set(light.map(({ id }) => id));
-const small = load('50m').filter(({ id }) => id !== undefined && !known.has(id));
-
-const round = ([lng, lat]: Position): Position => [Number(lng!.toFixed(2)), Number(lat!.toFixed(2))];
-
-const countries = [...light, ...small].map(({ id, properties, geometry }) => {
-  const shape = geometry as Polygon | MultiPolygon;
-  const polygons = shape.type === 'Polygon' ? [shape.coordinates] : shape.coordinates;
-  return { id: id === undefined ? null : String(id), name: properties.name, polygons: polygons.map((rings) => rings.map((ring) => ring.map(round))) };
-});
-
 const target = new URL('../src/map.json', import.meta.url);
-writeFileSync(target, JSON.stringify(countries));
-console.log(`${countries.length} countries, ${Math.round(readFileSync(target).length / 1024)} KB`);
+writeFileSync(target, JSON.stringify(map));
+const points = map.arcs.reduce((sum, arc) => sum + arc.length, 0);
+console.log(`${map.objects.countries.geometries.length} shapes, ${points} points, ${Math.round(readFileSync(target).length / 1024)} KB`);

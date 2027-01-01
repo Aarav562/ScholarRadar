@@ -1,5 +1,5 @@
 :root {
-  --bg: #e6eef1;
+  --bg: #eef2f4;
   --panel: #ffffff;
   --ink: #12252d;
   --muted: #526871;
@@ -113,13 +113,60 @@ select, input[type='search'] {
 
 main { position: relative; min-width: 0; overflow: hidden; }
 .globe { position: absolute; inset: 0; }
-.globe canvas { cursor: grab; }
+.globe canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; outline-offset: -3px; }
+.badge, .tip-anchor { position: absolute; left: 0; top: 0; pointer-events: none; will-change: transform; }
+.badge { transition: opacity 0.2s; }
+.badge-body {
+  position: absolute;
+  bottom: 6px;
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  translate: -50% 0;
+  transform-origin: 50% 100%;
+  animation: pop 0.45s 0.25s cubic-bezier(0.2, 1.5, 0.4, 1) backwards;
+}
+.badge-cap {
+  position: relative;
+  order: 2;
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border: 2px solid var(--panel);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--panel);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.28);
+}
+.badge-cap::after {
+  content: '';
+  position: absolute;
+  bottom: -7px;
+  border: 6px solid transparent;
+  border-top-color: var(--panel);
+  border-bottom: 0;
+}
+.badge-name {
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 650;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.18);
+}
+@keyframes pop { from { opacity: 0; scale: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .badge-body { animation: none; } }
 .globe-message { position: absolute; inset: 0; display: grid; place-content: center; padding: 2rem; text-align: center; color: var(--muted); }
 .globe-controls { position: absolute; right: 1rem; bottom: 1rem; display: grid; gap: 0.4rem; }
 .globe-controls button { width: 2.6rem; height: 2.6rem; padding: 0; font-size: 1.25rem; }
-.legend { position: absolute; left: 1rem; bottom: 1rem; display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; max-width: calc(100% - 5.5rem); font-size: 0.82rem; color: var(--muted); }
-.legend i { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.3rem; border-radius: 3px; vertical-align: -1px; }
 .globe-tip {
+  position: absolute;
+  bottom: 14px;
+  translate: -50% 0;
+  white-space: nowrap;
   display: grid;
   padding: 0.4rem 0.7rem;
   border: 1px solid var(--line);
@@ -148,6 +195,7 @@ input[type='search'] { margin: 1rem 0 0.5rem; }
 .countries span { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 .level { margin-top: 1.4rem; }
+.abroad { padding-top: 1rem; border-top: 1px solid var(--line); }
 h3 { font-size: 1rem; }
 h3 span { color: var(--muted); font-weight: 400; }
 .cards { display: grid; gap: 0.5rem; margin-top: 0.5rem; }
@@ -213,5 +261,4 @@ article > .small { margin-top: 0.8rem; }
   .filters-open main, .filters-open .results { visibility: hidden; }
   main { grid-row: 2; grid-column: 1; }
   .results { grid-row: 3; grid-column: 1; }
-  .legend { font-size: 0.75rem; }
 }
