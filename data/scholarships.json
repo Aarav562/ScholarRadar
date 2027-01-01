@@ -3939,5 +3939,3273 @@
     ],
     "cycle": "2027/28",
     "confirmedOn": "2026-12-31"
+  },
+  {
+    "id": "ernst-mach-worldwide",
+    "name": "Ernst Mach Scholarship – Worldwide",
+    "provider": "Austrian Government (OeAD)",
+    "hostCountry": "AUT",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Research stays in Austria for doctoral candidates studying elsewhere and recent graduates. It does not fund a full degree.",
+    "officialUrl": "https://studyinaustria.at/en/news/article/2026/08/ernst-mach-stipendium-weltweit-bewerbung-bis-1-dezember-2026",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students and researchers from outside Austria. Check the OeAD page for your country."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The new application deadline for the Ernst Mach Scholarship – Worldwide for the 2027/28 academic year is 1 December 2026."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "ista-phd",
+    "name": "ISTA PhD Program",
+    "provider": "Institute of Science and Technology Austria",
+    "hostCountry": "AUT",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Interdisciplinary PhD open to students with a bachelor’s or a master’s degree. Check the funding terms on the ISTA site.",
+    "officialUrl": "https://phd.ista.ac.at/phd-application-admission/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [
+      "science",
+      "computing"
+    ],
+    "fieldsNote": "Biology, chemistry, neuroscience, mathematics, computer science, physics, data science, astronomy, earth science and related areas.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-01-08",
+        "label": "Application deadline, 15:00 CET",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The deadline to submit applications is January 8, 2027, 3:00 PM CET."
+      },
+      {
+        "type": "step",
+        "date": "2027-01-12",
+        "label": "Recommendation letters due",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Referees must submit letters of recommendation by January 12, 2027 11:59 PM CET."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "ceu-financial-aid",
+    "name": "CEU Scholarships and Financial Aid",
+    "provider": "Central European University",
+    "hostCountry": "AUT",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Part-tuition awards for bachelor’s students, tuition and stipend awards for master’s students, and funded doctoral places in Vienna.",
+    "officialUrl": "https://www.ceu.edu/financialaid",
+    "funding": "varies",
+    "covers": [
+      "Bachelor’s: up to 50% of tuition",
+      "Master’s: usually 50% to 80% of tuition, and a stipend of €300 to €750 a month for some",
+      "PhD: full tuition and a monthly stipend of €2,002 before tax, for 48 months"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Financial aid deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Different for each programme.",
+        "quote": "Applicants who want to be considered for these awards must apply by the appropriate deadline."
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "estonia-national",
+    "name": "Estonian National Scholarships",
+    "provider": "Education and Youth Board (Harno)",
+    "hostCountry": "EST",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "For degree or exchange study in Estonia. Bachelor’s students can apply only in Estonian language and culture.",
+    "officialUrl": "https://www.harno.ee/en/scholarships-and-grants/scholarships-studying-and-working-estonia/scholarships-international",
+    "funding": "partial",
+    "covers": [
+      "€350 a month for bachelor’s and master’s students",
+      "€660 a month for doctoral students"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "ARM",
+        "AZE",
+        "BEL",
+        "BRA",
+        "BGR",
+        "CAN",
+        "HRV",
+        "CZE",
+        "CYP",
+        "EGY",
+        "FIN",
+        "FRA",
+        "GEO",
+        "DEU",
+        "GBR",
+        "GRC",
+        "HUN",
+        "IND",
+        "IDN",
+        "ISR",
+        "ITA",
+        "KAZ",
+        "LVA",
+        "LTU",
+        "MEX",
+        "MDA",
+        "CHN",
+        "PHL",
+        "POL",
+        "PRT",
+        "KOR",
+        "SVN",
+        "ESP",
+        "LKA",
+        "THA",
+        "TUN",
+        "TUR",
+        "UKR",
+        "USA"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-10-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "2026 application period will be open from 1st of October 2026 until October 31st 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-10-31",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "2026 application period will be open from 1st of October 2026 until October 31st 2026"
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "latvia-state",
+    "name": "Latvian State Scholarships",
+    "provider": "Latvian Government (VIAA)",
+    "hostCountry": "LVA",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "For study and research in Latvia. Bachelor’s applicants must have finished at least one year of study.",
+    "officialUrl": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+    "funding": "partial",
+    "covers": [
+      "Monthly scholarship for up to 10 months, or 11 months for PhD students"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "AZE",
+        "BEL",
+        "BGR",
+        "HRV",
+        "CYP",
+        "EGY",
+        "FIN",
+        "FRA",
+        "GEO",
+        "ISR",
+        "ITA",
+        "KAZ",
+        "KGZ",
+        "LTU",
+        "MEX",
+        "MDA",
+        "MNG",
+        "PER",
+        "POL",
+        "KOR",
+        "ESP",
+        "TJK",
+        "CHN",
+        "TUR",
+        "TKM",
+        "UKR",
+        "UZB",
+        "VNM",
+        "AUT",
+        "CAN",
+        "CZE",
+        "EST",
+        "DEU",
+        "HUN",
+        "ISL",
+        "IDN",
+        "JPN",
+        "SVK",
+        "CHE",
+        "USA"
+      ],
+      "groups": [],
+      "note": "For Belgium, only the French-speaking community."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The 2027/2028 call is announced, but this page gives no dates yet. Last year it ran from 1 February to 1 April.",
+        "quote": "Call for applications for the Latvian state scholarships 2027/2028"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "lithuania-state",
+    "name": "Lithuanian State Scholarships for Master’s Studies",
+    "provider": "Education Exchanges Support Foundation",
+    "hostCountry": "LTU",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Full-time master’s degrees, or the last two years of integrated studies, in Lithuania.",
+    "officialUrl": "https://studyin.lt/scholarships/",
+    "funding": "full",
+    "covers": [
+      "Monthly scholarship, €592 in 2026",
+      "Study costs up to the national standard"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "ARM",
+        "AZE",
+        "CHN",
+        "TWN",
+        "GEO",
+        "IDN",
+        "ISR",
+        "JPN",
+        "KAZ",
+        "MDA",
+        "NZL",
+        "PHL",
+        "KOR",
+        "UKR",
+        "USA",
+        "UZB",
+        "VNM"
+      ],
+      "groups": [],
+      "note": "Also open to foreign citizens of Lithuanian origin from outside the EU and EFTA."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-04-20",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Deadline 2026-04-20"
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "vilnius-tuition-waiver",
+    "name": "Vilnius University Tuition Fee Waiver",
+    "provider": "Vilnius University",
+    "hostCountry": "LTU",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Five full tuition waivers for outstanding full-time master’s students from outside the EU and EEA.",
+    "officialUrl": "https://studyin.lt/scholarships/",
+    "funding": "tuition",
+    "covers": [
+      "Full tuition"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-04-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Submit your application by 1 April 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "vilnius-arts-ukraine",
+    "name": "Vilnius Academy of Arts Discount for Ukrainian Students",
+    "provider": "Vilnius Academy of Arts",
+    "hostCountry": "LTU",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Half-price tuition for the whole of a full-time bachelor’s or master’s degree, for Ukrainians who do not get a state-funded place.",
+    "officialUrl": "https://studyin.lt/scholarships/",
+    "funding": "partial",
+    "covers": [
+      "50% of tuition"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "UKR"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [
+      "arts"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-06-10",
+        "label": "Bachelor’s application deadline",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "The application for BA study programmes will be opened until June 10th, 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-06-29",
+        "label": "Master’s application deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "The application for MA study programmes will be opened until June 29th, 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "czech-government",
+    "name": "Czech Government Scholarships",
+    "provider": "Czech Ministry of Education",
+    "hostCountry": "CZE",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Development scholarships for study at Czech public universities, in Czech or English depending on your country.",
+    "officialUrl": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "BIH",
+        "GEO",
+        "UKR",
+        "BLR",
+        "ETH",
+        "GAB",
+        "MRT",
+        "ZMB",
+        "BGD",
+        "KHM",
+        "PSE",
+        "GTM",
+        "HND"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "Selected fields only.",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-08-21",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The applications period for the academic year 2027/2028 is from 21 August until 30 September 2026."
+      },
+      {
+        "type": "deadline",
+        "date": "2026-09-30",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Each applicant is obliged to fill in an electronic application form by 30 September 2026 at the latest."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "banach-nawa",
+    "name": "Banach NAWA Scholarship",
+    "provider": "Polish National Agency for Academic Exchange",
+    "hostCountry": "POL",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Master’s degrees in Poland, with an optional year of preparatory Polish first.",
+    "officialUrl": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/landing",
+    "funding": "full",
+    "covers": [
+      "PLN 2,500 a month",
+      "No tuition at public universities",
+      "PLN 2,500 travel allowance"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "ALB",
+        "AGO",
+        "ARG",
+        "ARM",
+        "AZE",
+        "BLR",
+        "BIH",
+        "BRA",
+        "MNE",
+        "PHL",
+        "GEO",
+        "IND",
+        "IDN",
+        "IRQ",
+        "IRN",
+        "JOR",
+        "KAZ",
+        "KEN",
+        "XKK",
+        "LBN",
+        "MKD",
+        "MEX",
+        "MDA",
+        "MNG",
+        "NGA",
+        "PSE",
+        "PNG",
+        "PER",
+        "RWA",
+        "SEN",
+        "SRB",
+        "TZA",
+        "TUN",
+        "UKR",
+        "UZB",
+        "VNM"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-05-08",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "A country group can close earlier if it reaches its limit.",
+        "quote": "The deadline for submitting applications is May 8, 2026, 3:00 p.m. CEST."
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "By 31 July 2026.",
+        "quote": "Results are expected by July 31, 2026."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "slovak-government",
+    "name": "Slovak Government Scholarships",
+    "provider": "Slovak Ministry of Education",
+    "hostCountry": "SVK",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Study at public universities in Slovakia. If you do not speak Slovak, a 10-month language course comes first. Age limits apply.",
+    "officialUrl": "https://www.vladnestipendia.sk/en/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Only listed countries can apply. Pick yours in the guide on the official page."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "Slovak at B2 is needed to start the degree. The language course is part of the scholarship.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "romania-mfa",
+    "name": "Romanian Government Scholarships",
+    "provider": "Romanian Ministry of Foreign Affairs",
+    "hostCountry": "ROU",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Yearly scholarships for citizens of non-EU countries with good school or university results.",
+    "officialUrl": "https://scholarships.studyinromania.gov.ro/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EU"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The next call is not announced yet.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "world-in-serbia",
+    "name": "World in Serbia",
+    "provider": "Government of Serbia",
+    "hostCountry": "SRB",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Free study in Serbia for citizens of Non-Aligned Movement countries. An intensive Serbian course comes first.",
+    "officialUrl": "https://welcometoserbia.gov.rs/scholarships",
+    "funding": "full",
+    "covers": [
+      "Free education",
+      "Housing and meals in student dormitories",
+      "Monthly allowance",
+      "Health insurance",
+      "Serbian language course"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For member and observer states of the Non-Aligned Movement in Africa, Asia, and Central and South America."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Announced each year, through Serbian embassies.",
+        "quote": "Every year, the Ministry of Education announces a competition for the award of \"World in Serbia\" scholarships"
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "serbia-region",
+    "name": "Serbia for Serbians from the Region",
+    "provider": "Government of Serbia",
+    "hostCountry": "SRB",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "80 scholarships a year for members of the Serbian community in neighbouring countries, at state universities.",
+    "officialUrl": "https://welcometoserbia.gov.rs/scholarships",
+    "funding": "full",
+    "covers": [
+      "Free education",
+      "Student housing and meals",
+      "Health insurance",
+      "Monthly allowance"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For members of the Serbian national community in countries of the region."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "iceland-government",
+    "name": "Icelandic Government Scholarships",
+    "provider": "Icelandic Government, run by the Árni Magnússon Institute",
+    "hostCountry": "ISL",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "The bachelor’s programme in Icelandic as a Second Language at the University of Iceland. You need basic Icelandic and a year of humanities study.",
+    "officialUrl": "https://www.arnastofnun.is/en/about-scholarship",
+    "funding": "full",
+    "covers": [
+      "Registration fees",
+      "Monthly stipend for room and board, September to April"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "AUT",
+        "BGR",
+        "CAN",
+        "CHN",
+        "HRV",
+        "CZE",
+        "DNK",
+        "EST",
+        "FRO",
+        "FIN",
+        "FRA",
+        "DEU",
+        "NLD",
+        "HUN",
+        "ITA",
+        "JPN",
+        "LVA",
+        "LTU",
+        "NOR",
+        "POL",
+        "RUS",
+        "SVK",
+        "ESP",
+        "SWE",
+        "CHE",
+        "GBR",
+        "USA"
+      ],
+      "groups": [],
+      "note": "Applicants from the US apply through Fulbright, with another deadline."
+    },
+    "fields": [
+      "arts"
+    ],
+    "fieldsNote": "Icelandic as a Second Language.",
+    "languageTest": "required",
+    "languageNote": "Proof of English, and a basic knowledge of Icelandic.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-12-01",
+        "label": "Application posted by",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives this date without a year, as a yearly deadline.",
+        "quote": "Applications must be sent to the Árni Magnússon Institute for Icelandic Studies postmarked no later than December 1."
+      },
+      {
+        "type": "step",
+        "date": "2027-02-01",
+        "label": "Apply for admission to the University of Iceland",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives this date without a year, as a yearly deadline.",
+        "quote": "successful applicants will need to apply separately for admission to the University of Iceland by February 1"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "bi-norwegian",
+    "name": "BI Entrance Scholarships",
+    "provider": "BI Norwegian Business School",
+    "hostCountry": "NOR",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Merit scholarships for new bachelor’s and master’s students, including the BI Presidential Scholarship.",
+    "officialUrl": "https://www.bi.no/en/programmes-and-individual-courses/scholarships/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Each scholarship has its own citizenship rules."
+    },
+    "fields": [
+      "business"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-03-01",
+        "label": "Application deadline, international bachelor’s applicants",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "The page gives this date without a year, as a yearly deadline.",
+        "quote": "March 1 | International applicants to bachelor programmes"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-03-01",
+        "label": "Application deadline, all master’s applicants",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "The page gives this date without a year, as a yearly deadline.",
+        "quote": "March 1 | All applicants to masterprogrammes"
+      },
+      {
+        "type": "results",
+        "date": null,
+        "label": "Master’s results",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "Mostly in late April.",
+        "quote": "The majority of the scholarships will be awarded in late April."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "dtu-tuition-waiver",
+    "name": "DTU Tuition Fee Waivers",
+    "provider": "Technical University of Denmark",
+    "hostCountry": "DNK",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A limited number of merit waivers for new master’s students from outside the EU and EEA. Autumn intake only.",
+    "officialUrl": "https://www.dtu.dk/english/education/graduate/application-and-admission/fees-and-funding/tuition-fee-waivers",
+    "funding": "tuition",
+    "covers": [
+      "Tuition for two years"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA"
+      ],
+      "note": "Some people are exempt from fees and do not need a waiver."
+    },
+    "fields": [
+      "engineering",
+      "computing",
+      "science"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-01-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives this date without a year, as a yearly deadline. Add a separate personal statement for the waiver.",
+        "quote": "To be considered for a waiver you must apply by 15 January"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "sdu-sonderborg-vejle",
+    "name": "SDU Scholarships in Sønderborg and Vejle",
+    "provider": "University of Southern Denmark",
+    "hostCountry": "DNK",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A very limited number of scholarships for programmes taught on the Sønderborg and Vejle campuses.",
+    "officialUrl": "https://www.sdu.dk/en/uddannelse/fees_and_funding",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [],
+      "groups": [
+        "EEA"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "aalto-excellence",
+    "name": "Aalto University Excellence Scholarships",
+    "provider": "Aalto University",
+    "hostCountry": "FIN",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Tuition waivers for the highest-ranked applicants who have to pay fees. You apply while applying for admission.",
+    "officialUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "funding": "tuition",
+    "covers": [
+      "Tuition fee waiver"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHE"
+      ],
+      "groups": [
+        "EEA"
+      ],
+      "note": "For applicants who have to pay tuition fees."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Same as the admission application period.",
+        "quote": "Applicants who are liable for tuition fees may apply for a scholarship (i.e., a tuition fee waiver) during the application period."
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "carolina-postgraduate",
+    "name": "Fundación Carolina Postgraduate Scholarships",
+    "provider": "Fundación Carolina",
+    "hostCountry": "ESP",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Master’s and specialist courses in Spain for graduates from Latin America and Portugal.",
+    "officialUrl": "https://www.fundacioncarolina.es/formacion/postgrado/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For citizens and residents of Latin American countries in the Ibero-American Community, or of Portugal."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The next call is not announced yet.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "cyprus-state-foundation",
+    "name": "Cyprus State Scholarship Foundation",
+    "provider": "Republic of Cyprus",
+    "hostCountry": "CYP",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "Scholarships based on grades, or on grades and family income, for students in Cyprus.",
+    "officialUrl": "https://highereducation.ac.cy/en/spoudes-cyprus/ypotrofies",
+    "funding": "partial",
+    "covers": [
+      "Up to €3,000 a year for a first degree",
+      "Up to €4,000 a year for a second-cycle degree"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Open to Cypriot, EU and third-country students."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "kaust-fellowship",
+    "name": "KAUST Fellowship",
+    "provider": "King Abdullah University of Science and Technology",
+    "hostCountry": "SAU",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Funded master’s and PhD study in science and engineering on the Red Sea coast.",
+    "officialUrl": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+    "funding": "full",
+    "covers": [
+      "Full tuition",
+      "US$20,000 a year for master’s students, US$25,000 to US$30,000 for PhD students",
+      "Shared housing",
+      "Health insurance",
+      "Visa, relocation and travel costs"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [
+      "science",
+      "engineering",
+      "computing"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-09-28",
+        "label": "Round 2 opens",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Round 2 application open | 28 September 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-01-03",
+        "label": "Round 2 deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Round 2 application deadline | 3 January 2027"
+      },
+      {
+        "type": "opens",
+        "date": "2027-01-04",
+        "label": "Round 3 opens",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Round 3 application open | 4 January 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-17",
+        "label": "Round 2 decisions",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Round 2 decisions released by | 17 March 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-03-21",
+        "label": "Round 3 deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Round 3 application deadline | 21 March 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-05-12",
+        "label": "Round 3 decisions",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Round 3 decisions released by | 12 May 2027"
+      },
+      {
+        "type": "start",
+        "date": "2027-08-29",
+        "label": "Autumn semester starts",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Fall semester starts | 29 August 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "hbku-graduate",
+    "name": "HBKU Graduate Scholarships",
+    "provider": "Hamad Bin Khalifa University",
+    "hostCountry": "QAT",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Tuition waivers and monthly stipends for selected full-time graduate students in Doha.",
+    "officialUrl": "https://www.hbku.edu.qa/scholarship",
+    "funding": "varies",
+    "covers": [
+      "Tuition waiver",
+      "QAR 7,000 a month for international master’s students",
+      "QAR 9,000 a month for international PhD students",
+      "One return flight"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Stipends for local students are limited."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The scholarship page gives no dates. Check the admissions calendar.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "nyu-abu-dhabi-aid",
+    "name": "NYU Abu Dhabi Financial Aid",
+    "provider": "New York University Abu Dhabi",
+    "hostCountry": "ARE",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Aid based on family need for undergraduates from any country. You apply with the CSS Profile.",
+    "officialUrl": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Emirati citizens have a separate scholarship."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-01-22",
+        "label": "Early Decision II aid deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Extended because the CSS Profile is closed until about 15 January.",
+        "quote": "The Early Decision II financial aid deadline has been extended to January 22"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Regular Decision aid deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives this date without a year, as a yearly deadline.",
+        "quote": "Regular Decision | February 1"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "heydar-aliyev-grant",
+    "name": "Heydar Aliyev International Education Grant",
+    "provider": "Government of Azerbaijan",
+    "hostCountry": "AZE",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "100 grants a year for study at universities in Azerbaijan, including general medicine.",
+    "officialUrl": "https://international.khazar.org/en/event/heydar-aliyev-international-education-grant-program",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "International flights",
+      "Monthly allowance",
+      "Medical insurance",
+      "Visa and registration"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For members of the Organisation of Islamic Cooperation and the Non-Aligned Movement, small island developing states, and countries with close ties to Azerbaijan."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-04-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page also mentions 1 June for some documents.",
+        "quote": "April 15, 2026 @ 6:00 pm"
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "nazarbayev-phd",
+    "name": "Nazarbayev University PhD Grants",
+    "provider": "Nazarbayev University",
+    "hostCountry": "KAZ",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Grant-funded PhD places in Astana for Kazakh and international applicants.",
+    "officialUrl": "https://nu.edu.kz/announcement/applications-for-nu-phd-programs-2026-2027-academic-year-are-now-open/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-03-03",
+        "label": "Grant deadline, international applicants",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "for international applicants: March 3, 2026, 2 pm (Astana time);"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-03-30",
+        "label": "Grant deadline, citizens of Kazakhstan",
+        "levels": [],
+        "countries": [
+          "KAZ"
+        ],
+        "note": "",
+        "quote": "for the citizens of the Republic of Kazakhstan: March 30, 2026, 2 pm (Astana time)."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "auca-financial-aid",
+    "name": "AUCA Financial Aid",
+    "provider": "American University of Central Asia",
+    "hostCountry": "KGZ",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Scholarships and tuition discounts in Bishkek. The university says 70% of its undergraduates receive one.",
+    "officialUrl": "https://auca.kg/en/financial_aid/",
+    "funding": "partial",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students from CIS countries."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Financial aid deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Check the page for this year’s date.",
+        "quote": "It’s essential to submit your financial aid application before the specified deadline."
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "wiut-scholarship",
+    "name": "WIUT Scholarship Programme",
+    "provider": "Westminster International University in Tashkent",
+    "hostCountry": "UZB",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "About 30 full fee waivers a year for the foundation course, decided by IELTS and a maths exam.",
+    "officialUrl": "https://www.wiut.uz/scholarship",
+    "funding": "tuition",
+    "covers": [
+      "100% of fees for the foundation year"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "UZB"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "IELTS.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-07-15",
+        "label": "IELTS certificate due",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Upload a valid IELTS certificate through the Admissions Portal by 15 July 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "nalanda-international",
+    "name": "Nalanda Scholarship for International Students",
+    "provider": "Nalanda University",
+    "hostCountry": "IND",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "For students from developing countries. You apply online and attend an online interview.",
+    "officialUrl": "https://nalandauniv.edu.in/nu-scholarship-for-international-meritorious-students/",
+    "funding": "tuition",
+    "covers": [
+      "Tuition waiver"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students from developing countries."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "ashoka-scholarships",
+    "name": "Ashoka Scholarships",
+    "provider": "Ashoka University",
+    "hostCountry": "IND",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "500 merit and need-based scholarships for the undergraduate class of 2027. International students can apply for need-based aid.",
+    "officialUrl": "https://www.ashoka.edu.in/admissions/scholarships/",
+    "funding": "varies",
+    "covers": [
+      "Up to 100% of tuition for some exam achievers"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "auw-scholarships",
+    "name": "AUW Scholarships",
+    "provider": "Asian University for Women",
+    "hostCountry": "BGD",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Need-based full and partial scholarships for women, in Chittagong. The university says 85% of its students receive support.",
+    "officialUrl": "https://asian-university.org/scholarships/",
+    "funding": "varies",
+    "covers": [
+      "Full awards: tuition, room and board, course supplies, activities and primary healthcare"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Women only."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "vistec",
+    "name": "VISTEC Graduate Admission",
+    "provider": "Vidyasirimedhi Institute of Science and Technology",
+    "hostCountry": "THA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Research degrees in science and engineering in Rayong. Check the current scholarship terms when you apply.",
+    "officialUrl": "https://www.vistec.ac.th/admission/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [
+      "science",
+      "engineering",
+      "computing"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-10-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Admission 2027 will open on 1 October 2026 to 15 February 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Admission 2027 will open on 1 October 2026 to 15 February 2027."
+      },
+      {
+        "type": "interview",
+        "date": "2027-02-27",
+        "label": "Interview and written exam",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Interview & Written Examination | February 27, 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-03-31",
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Result Notification | March 31, 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "chulabhorn-graduate",
+    "name": "Chulabhorn Graduate Institute Scholarships",
+    "provider": "Chulabhorn Graduate Institute",
+    "hostCountry": "THA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Separate scholarships for ASEAN citizens, other international students, and Thai students, in science.",
+    "officialUrl": "https://www.cgi.ac.th/admission/scholarship/",
+    "funding": "varies",
+    "covers": [
+      "Full awards: tuition, fees and stipend",
+      "Partial awards: tuition and fees"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [
+      "science"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "paragon-rectors",
+    "name": "Paragon Rector’s Scholarship",
+    "provider": "Paragon International University",
+    "hostCountry": "KHM",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Tuition scholarships in Phnom Penh, decided on your whole application and portfolio.",
+    "officialUrl": "https://www.paragoniu.edu.kh/scholarships",
+    "funding": "tuition",
+    "covers": [
+      "Part or all of tuition for the full programme"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-10-07",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application for Rector’s Scholarship for Academic Year 2026-2027 is open till 07 October 2026."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "searca",
+    "name": "SEARCA Full Master’s and PhD Scholarships",
+    "provider": "SEARCA",
+    "hostCountry": "PHL",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Agriculture and related degrees at universities in Southeast Asia, for staff of universities, research institutes and government agencies.",
+    "officialUrl": "https://www.searca.org/full-master-phd-scholarships",
+    "funding": "full",
+    "covers": [
+      "Tuition and fees",
+      "Stipend for food and housing",
+      "Books and supplies"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "ASEAN"
+      ],
+      "note": "For citizens of SEAMEO member countries."
+    },
+    "fields": [
+      "agriculture"
+    ],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "IELTS 6.0 or TOEFL iBT 75 preferred.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-09-01",
+        "label": "Apply to your education ministry from",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Submission to the Ministry of (Higher) Education: 1 September–31 October 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-10-31",
+        "label": "Ministry deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Submission to the Ministry of (Higher) Education: 1 September–31 October 2026"
+      },
+      {
+        "type": "interview",
+        "date": null,
+        "label": "Interviews",
+        "levels": [],
+        "countries": [],
+        "note": "15 January to 15 April 2027.",
+        "quote": "Interview of Qualified Applicants: 15 January–15 April 2027"
+      },
+      {
+        "type": "results",
+        "date": "2027-05-31",
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Release of Application Results: 31 May 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "knb-indonesia",
+    "name": "KNB Scholarship",
+    "provider": "Government of Indonesia",
+    "hostCountry": "IDN",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Degrees at Indonesian universities for students from developing countries. You need a recommendation letter from an Indonesian embassy. Age limits apply.",
+    "officialUrl": "https://unit.usd.ac.id/en/kemitraan-negara-berkembang-knb/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For citizens of developing countries."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "required",
+    "languageNote": "An English test, unless you come from an English-speaking country or studied in English.",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-03-31",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "applications for the KNB scholarship will remain open until March 31, 2026"
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "tigp",
+    "name": "Taiwan International Graduate Program",
+    "provider": "Academia Sinica",
+    "hostCountry": "TWN",
+    "levels": [
+      "phd"
+    ],
+    "summary": "English-taught PhD programmes run with Taiwanese universities, in 14 subject areas. You can apply to only one.",
+    "officialUrl": "https://tigp.apps.sinica.edu.tw",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [
+      "science",
+      "computing",
+      "agriculture",
+      "social"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-11-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "from November 1st, 2026 to February 1st, 2027 (GMT+8 Time Zone)"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "from November 1st, 2026 to February 1st, 2027 (GMT+8 Time Zone)"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "taiwan-icdf",
+    "name": "TaiwanICDF Scholarship",
+    "provider": "International Cooperation and Development Fund",
+    "hostCountry": "TWN",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Degrees at partner universities in Taiwan for students from partner countries. You apply to both the university and the ICDF.",
+    "officialUrl": "https://www.ihrd.ntnu.edu.tw/index.php/en/admissions/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For eligible partner countries. See the 2027 application guidebook."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-12-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Dec 1, 2026 ~ Mar 15, 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-03-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "As published by National Taiwan Normal University.",
+        "quote": "Dec 1, 2026 ~ Mar 15, 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "hong-kong-phd",
+    "name": "Hong Kong PhD Fellowship Scheme",
+    "provider": "Research Grants Council of Hong Kong",
+    "hostCountry": "HKG",
+    "levels": [
+      "phd"
+    ],
+    "summary": "400 fellowships for new full-time PhD students at eight Hong Kong universities.",
+    "officialUrl": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "funding": "full",
+    "covers": [
+      "HK$344,400 a year (2026/27 rate)",
+      "HK$14,400 a year for conference and research travel"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "This page gives no dates. Check the scheme’s timetable.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "cas-anso",
+    "name": "CAS-ANSO Scholarship",
+    "provider": "Chinese Academy of Sciences and ANSO",
+    "hostCountry": "CHN",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Master’s and PhD places at USTC and the University of Chinese Academy of Sciences.",
+    "officialUrl": "https://www.anso.org.cn/programmes/talent/scholarship/",
+    "funding": "full",
+    "covers": [
+      "Tuition waiver",
+      "CNY 3,000 a month for master’s students, CNY 6,000 or 7,000 for PhD students",
+      "One international trip to China"
+    ],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "CHN"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "varies",
+    "languageNote": "You must be proficient in English or Chinese.",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-11-17",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The 2027 CAS-ANSO Scholarship is open for application on 17th November 2026."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-02-28",
+        "label": "Application and referee deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Deadline for Applicants and Referees: 28th February 2027 (Beijing Time)"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "uct-mastercard",
+    "name": "Mastercard Foundation Scholars at UCT",
+    "provider": "University of Cape Town",
+    "hostCountry": "ZAF",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "For talented young Africans facing social and economic barriers, for a first bachelor’s degree or selected postgraduate programmes.",
+    "officialUrl": "https://www.uct.ac.za/node/648803",
+    "funding": "full",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-09-30",
+        "label": "Bachelor’s deadline",
+        "levels": [
+          "undergraduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "the Mastercard Foundation Scholars Program application deadline is 30 September 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-10-31",
+        "label": "Postgraduate deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "the Mastercard Foundation Scholars Program application deadline is 31 October 2026"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "mandela-rhodes",
+    "name": "Mandela Rhodes Scholarship",
+    "provider": "Mandela Rhodes Foundation",
+    "hostCountry": "ZAF",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "An honours or master’s degree in South Africa with a leadership programme, for Africans aged 19 to 29.",
+    "officialUrl": "https://www.mandelarhodes.org/scholarship/apply/",
+    "funding": "full",
+    "covers": [
+      "Tuition and registration",
+      "Study materials, research and medical aid allowances",
+      "Accommodation and meals",
+      "Personal allowance",
+      "Flights for students from abroad"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Applicants from outside South Africa may need to have their qualifications verified."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-03-09",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications for 2028 will open 9 March 2027"
+      },
+      {
+        "type": "deadline",
+        "date": "2027-04-14",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives this date without a year. References are due by then too.",
+        "quote": "The deadline is 14 April, by which time all application documentation needs to have been uploaded."
+      }
+    ],
+    "cycle": "2028",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "aims-ai-science",
+    "name": "AIMS AI for Science Master’s",
+    "provider": "AIMS South Africa and Google DeepMind",
+    "hostCountry": "ZAF",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A one-year residential master’s in AI applied to science, with about 40 scholarships. September 2027 is the last intake.",
+    "officialUrl": "https://ai.aims.ac.za/",
+    "funding": "full",
+    "covers": [
+      "Full scholarship",
+      "Equipment and computing costs"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "For students from across Africa."
+    },
+    "fields": [
+      "computing",
+      "science"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-01-04",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications open on Monday 4 January 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-03-08",
+        "label": "First-round deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The deadline for the first round of the application process is 11:59 PM SAST on 8 March 2027."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "aims-ghana",
+    "name": "AIMS Ghana Structured Master’s",
+    "provider": "African Institute for Mathematical Sciences",
+    "hostCountry": "GHA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A residential master’s in mathematical sciences over three semesters.",
+    "officialUrl": "https://aims.edu.gh/application/masters-in-mathematical-sciences-application/",
+    "funding": "full",
+    "covers": [
+      "Full scholarship",
+      "Housing, food and health insurance"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students from across Africa."
+    },
+    "fields": [
+      "science",
+      "computing"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-03-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Application Deadline: 15th March 2026"
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "ashesi-scholarships",
+    "name": "Ashesi Scholarships",
+    "provider": "Ashesi University",
+    "hostCountry": "GHA",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Need-based scholarships for admitted students, from part of tuition to the whole cost of study.",
+    "officialUrl": "https://ashesi.edu.gh/scholarships/",
+    "funding": "varies",
+    "covers": [
+      "Part or all of tuition",
+      "Some awards: housing, meals, learning materials and living expenses"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "aims-senegal",
+    "name": "AIMS Senegal Structured Master’s",
+    "provider": "African Institute for Mathematical Sciences",
+    "hostCountry": "SEN",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A residential master’s in mathematical sciences. Selected students receive a full or partial scholarship.",
+    "officialUrl": "https://aims-senegal.org/application/masters-in-mathematical-sciences-application/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students from across Africa."
+    },
+    "fields": [
+      "science",
+      "computing"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-03-31",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page also says applications are closed for now and an opening date will follow.",
+        "quote": "Application deadline: 31 March 2027"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "aims-rwanda",
+    "name": "AIMS Rwanda Structured Master’s",
+    "provider": "African Institute for Mathematical Sciences",
+    "hostCountry": "RWA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "A residential master’s in mathematical sciences. Accepted students receive a full or partial scholarship.",
+    "officialUrl": "https://aims.ac.rw/application/masters-in-mathematical-sciences-application/",
+    "funding": "varies",
+    "covers": [
+      "Full awards: tuition, accommodation, meals and travel"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For students from across Africa."
+    },
+    "fields": [
+      "science",
+      "computing"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page still shows an old deadline. Check for the 2027 intake.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "cmu-africa-mastercard",
+    "name": "Mastercard Foundation Scholars at CMU-Africa",
+    "provider": "Carnegie Mellon University Africa",
+    "hostCountry": "RWA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Master’s degrees in information technology, electrical and computer engineering, or engineering AI, in Kigali.",
+    "officialUrl": "https://africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+    "funding": "full",
+    "covers": [
+      "Tuition and fees",
+      "Health insurance",
+      "Travel and basic living expenses"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Financial aid is for admitted students of African nationality."
+    },
+    "fields": [
+      "computing",
+      "engineering"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Scholarships are decided after admission. Check the admission deadlines.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "ughe-mastercard",
+    "name": "Mastercard Foundation Scholars at UGHE",
+    "provider": "University of Global Health Equity",
+    "hostCountry": "RWA",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "The Master of Science in Global Health Delivery in Rwanda, for young Africans.",
+    "officialUrl": "https://ughe.org/mastercard-foundation-scholars-program-at-the-university-of-global-health-equity/",
+    "funding": "full",
+    "covers": [
+      "Tuition, housing and meals",
+      "Monthly allowance",
+      "Return flight"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Dual citizens, refugees and permanent residents of countries outside Africa are not eligible."
+    },
+    "fields": [
+      "medicine"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-12-14",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications will open on 14 December, 2026."
+      },
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Shown in the application portal.",
+        "quote": "Both MGHD and MHPE programs have specific requirements and deadlines."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "makerere-mastercard",
+    "name": "Mastercard Foundation Scholars at Makerere",
+    "provider": "Makerere University",
+    "hostCountry": "UGA",
+    "levels": [
+      "undergraduate",
+      "graduate"
+    ],
+    "summary": "245 undergraduate and 13 master’s scholarships in Kampala, with most places for young women.",
+    "officialUrl": "https://apply.mastercardfoundation.mak.ac.ug/announcements/30",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For young people from Africa. The master’s round also required a first degree from an African country."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-06-05",
+        "label": "Master’s deadline",
+        "levels": [
+          "graduate"
+        ],
+        "countries": [],
+        "note": "",
+        "quote": "The application submission deadline is Friday, 5th June 2026, at 11:59 p.m. EAT."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "mauritius-africa",
+    "name": "Mauritius–Africa Scholarship Scheme",
+    "provider": "Government of Mauritius",
+    "hostCountry": "MUS",
+    "levels": [
+      "undergraduate",
+      "graduate",
+      "phd"
+    ],
+    "summary": "Full-time study at public universities and colleges in Mauritius. You apply through your own country’s scholarship agency.",
+    "officialUrl": "https://scholarships.gov.gh/opportunities/the-mauritius-africa-scholarship-scheme-20262027-academic-year",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For African countries. The linked page is Ghana’s notice. Ask your country’s scholarship agency for its own."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Your country’s agency sets the date. This page covers 2026/27.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "pau-kenya",
+    "name": "Pan African University Scholarship – Basic Sciences, Technology and Innovation",
+    "provider": "African Union",
+    "hostCountry": "KEN",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Master’s and PhD study at one of the African Union’s own postgraduate institutes, for Africans and the diaspora. Age limits apply.",
+    "officialUrl": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
+    "funding": "full",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Also open to the African diaspora."
+    },
+    "fields": [
+      "science",
+      "computing",
+      "engineering"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2025-12-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The Call will be launched on 15 November and will close on 15 December 2025."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "pau-nigeria",
+    "name": "Pan African University Scholarship – Earth and Life Sciences",
+    "provider": "African Union",
+    "hostCountry": "NGA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Master’s and PhD study at one of the African Union’s own postgraduate institutes, for Africans and the diaspora. Age limits apply.",
+    "officialUrl": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
+    "funding": "full",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Also open to the African diaspora."
+    },
+    "fields": [
+      "science",
+      "agriculture",
+      "medicine"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2025-12-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The Call will be launched on 15 November and will close on 15 December 2025."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "pau-algeria",
+    "name": "Pan African University Scholarship – Water and Energy Sciences",
+    "provider": "African Union",
+    "hostCountry": "DZA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Master’s and PhD study at one of the African Union’s own postgraduate institutes, for Africans and the diaspora. Age limits apply.",
+    "officialUrl": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
+    "funding": "full",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Also open to the African diaspora."
+    },
+    "fields": [
+      "engineering",
+      "science"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2025-12-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The Call will be launched on 15 November and will close on 15 December 2025."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "pau-cameroon",
+    "name": "Pan African University Scholarship – Governance, Humanities and Social Sciences",
+    "provider": "African Union",
+    "hostCountry": "CMR",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Master’s and PhD study at one of the African Union’s own postgraduate institutes, for Africans and the diaspora. Age limits apply.",
+    "officialUrl": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027",
+    "funding": "full",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": "Also open to the African diaspora."
+    },
+    "fields": [
+      "social",
+      "arts"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2025-12-15",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "The Call will be launched on 15 November and will close on 15 December 2025."
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "pec-pg-brazil",
+    "name": "PEC-PG Scholarships",
+    "provider": "Brazilian Government (CAPES, CNPq and MRE)",
+    "hostCountry": "BRA",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Up to 100 master’s and 100 doctoral scholarships at Brazilian universities. Each selected university runs its own round.",
+    "officialUrl": "https://www.ort.edu.uy/en/news/becas-de-maestria-y-doctorado-en-brasil-convocatoria-del-programa-de-estudiantes-convnio-de-posgrado-2027",
+    "funding": "varies",
+    "covers": [
+      "R$2,100 a month for master’s students",
+      "R$3,100 a month for doctoral students"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "For citizens of participating countries who live outside Brazil."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Set by each university.",
+        "quote": "each selected institution will announce its opportunities, requirements, deadlines, and application procedures"
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "mexico-amexcid",
+    "name": "Mexican Government Excellence Scholarships",
+    "provider": "AMEXCID",
+    "hostCountry": "MEX",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Scholarships for foreigners at 90 Mexican institutions, offered to more than 170 countries.",
+    "officialUrl": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Offered to more than 170 countries. Check that yours is in the call."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The 2026 call is the latest published.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2026",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "beca-colombia",
+    "name": "Beca Colombia for Foreigners",
+    "provider": "ICETEX",
+    "hostCountry": "COL",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Postgraduate study at Colombian universities. You first need admission to a programme in the call’s catalogue.",
+    "officialUrl": "https://urosario.edu.co/convocatoria/beca-colombia-para-extranjeros-2026",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "except",
+      "countries": [
+        "COL"
+      ],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2026-03-25",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Apertura de aplicaciones: 25 de marzo 2026"
+      },
+      {
+        "type": "deadline",
+        "date": "2026-06-05",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "As published by Universidad del Rosario.",
+        "quote": "Cierre de aplicaciones: 05 de junio 2026"
+      },
+      {
+        "type": "results",
+        "date": "2026-06-18",
+        "label": "Results",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Publicación de resultados: 18 de junio 2026"
+      }
+    ],
+    "cycle": "2026",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "upeace-waivers",
+    "name": "UPEACE Scholarships and Tuition Waivers",
+    "provider": "University for Peace",
+    "hostCountry": "CRI",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Automatic and merit-based tuition waivers at the UN-mandated university in Costa Rica.",
+    "officialUrl": "https://upeace.org/scholarship-opportunities/",
+    "funding": "tuition",
+    "covers": [
+      "30% or 50% of tuition",
+      "The US$2,500 administrative fee is not covered"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "The automatic waivers depend on your country, your university or your status."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "zamorano-scholarships",
+    "name": "Zamorano Scholarships",
+    "provider": "Zamorano Pan-American Agricultural School",
+    "hostCountry": "HND",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Full or partial tuition scholarships for applicants with an admission score of at least 80%.",
+    "officialUrl": "https://zamorano.edu/en/asistencia-financiera/",
+    "funding": "varies",
+    "covers": [
+      "Full tuition, or 20% to 50% of tuition"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [
+      "agriculture"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "uwi-sta-research-waiver",
+    "name": "UWI St. Augustine Research Tuition Waiver",
+    "provider": "University of the West Indies",
+    "hostCountry": "TTO",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "For M.Phil. and Ph.D. research students in all faculties at the St. Augustine campus.",
+    "officialUrl": "https://sta.uwi.edu/research/postgraduate-scholarships-bursaries",
+    "funding": "tuition",
+    "covers": [
+      "Tuition waiver"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": "Open to local, regional and international students."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2026-09-16",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Closing Date for both the submission of the application and the supporting documents is - September 16, 2026"
+      }
+    ],
+    "cycle": "2026/27",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "sgu-global",
+    "name": "SGU Global Scholarship",
+    "provider": "St. George’s University School of Medicine",
+    "hostCountry": "GRD",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "For international students entering the four-year MD programme. You are considered automatically once accepted.",
+    "officialUrl": "https://www.sgu.edu/school-of-medicine/scholarships/",
+    "funding": "partial",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Amounts and eligibility depend on your citizenship."
+    },
+    "fields": [
+      "medicine"
+    ],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "No separate application. Apply for admission.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "mcgill-mastercard",
+    "name": "Mastercard Foundation Scholars at McGill",
+    "provider": "McGill University",
+    "hostCountry": "CAN",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Graduate study in Montreal. You apply to the scholarship first, and only pre-screened applicants are invited to apply for admission.",
+    "officialUrl": "https://www.mcgill.ca/mastercardfdn-scholars/apply",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Check the eligibility page."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Closed for autumn 2027. News of the next round is due in spring 2027.",
+        "quote": "The application period for the Fall 2027 cohort is now closed."
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "ubc-four-year",
+    "name": "UBC Four Year Doctoral Fellowship",
+    "provider": "University of British Columbia",
+    "hostCountry": "CAN",
+    "levels": [
+      "phd"
+    ],
+    "summary": "Up to four years of funding for outstanding doctoral students, usually from the first year.",
+    "officialUrl": "https://www.grad.ubc.ca/awards/four-year-doctoral-fellowship-4yf",
+    "funding": "full",
+    "covers": [
+      "CA$24,000 a year",
+      "Full tuition"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no single date. Ask your graduate programme.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "berea-no-tuition",
+    "name": "Berea College Full Funding",
+    "provider": "Berea College",
+    "hostCountry": "USA",
+    "levels": [
+      "undergraduate"
+    ],
+    "summary": "Every student’s tuition, housing, food and fees are covered without loans. For students with limited means.",
+    "officialUrl": "https://www.berea.edu/fullyfunded",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Housing",
+      "Food",
+      "Fees"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "Check the admission rules for international students."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "cambridge-mastercard",
+    "name": "Mastercard Foundation Scholars at Cambridge",
+    "provider": "University of Cambridge",
+    "hostCountry": "GBR",
+    "levels": [
+      "graduate"
+    ],
+    "summary": "Master’s study for outstanding African students, with leadership training.",
+    "officialUrl": "https://www.mastercardfoundation.fund.cam.ac.uk/",
+    "funding": "varies",
+    "covers": [],
+    "nationality": {
+      "rule": "only",
+      "countries": [],
+      "groups": [
+        "Africa"
+      ],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "Depends on your course.",
+        "quote": "checking your course's deadline"
+      }
+    ],
+    "cycle": "2027/28",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "usp-pseri",
+    "name": "Pacific Scholarship for Excellence in Research and Innovation",
+    "provider": "University of the South Pacific",
+    "hostCountry": "FJI",
+    "levels": [
+      "graduate",
+      "phd"
+    ],
+    "summary": "Full-time research master’s and PhD study at a USP campus. You must be 35 or younger for a master’s, or 45 or younger for a PhD.",
+    "officialUrl": "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/",
+    "funding": "full",
+    "covers": [
+      "Tuition",
+      "Dependants’ and establishment allowances for those who qualify",
+      "Return airfare if you move to another country"
+    ],
+    "nationality": {
+      "rule": "only",
+      "countries": [
+        "COK",
+        "FJI",
+        "KIR",
+        "MHL",
+        "NRU",
+        "NIU",
+        "WSM",
+        "SLB",
+        "TKL",
+        "TON",
+        "TUV",
+        "VUT"
+      ],
+      "groups": [],
+      "note": "For citizens of USP member countries."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": "2027-01-05",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Closing date for applications is midnight Tuesday 5th January, 2027."
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "uq-graduate-research",
+    "name": "UQ Graduate Research School Scholarships",
+    "provider": "University of Queensland",
+    "hostCountry": "AUS",
+    "levels": [
+      "phd"
+    ],
+    "summary": "For domestic and international PhD and professional doctorate students.",
+    "officialUrl": "https://scholarships.uq.edu.au/scholarships",
+    "funding": "full",
+    "covers": [
+      "AU$40,600 a year, tax free (2027 rate)",
+      "Overseas student health cover"
+    ],
+    "nationality": {
+      "rule": "all",
+      "countries": [],
+      "groups": [],
+      "note": ""
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "deadline",
+        "date": null,
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "The list page gives no dates.",
+        "quote": ""
+      }
+    ],
+    "cycle": "2027",
+    "confirmedOn": "2027-01-01"
+  },
+  {
+    "id": "massey-doctoral",
+    "name": "Massey University Doctoral Scholarship",
+    "provider": "Massey University",
+    "hostCountry": "NZL",
+    "levels": [
+      "phd"
+    ],
+    "summary": "For high-achieving full-time or part-time doctoral students. You need an offer of a doctoral place first.",
+    "officialUrl": "https://www.massey.ac.nz/study/scholarships-and-awards/massey-university-doctoral-scholarship/",
+    "funding": "full",
+    "covers": [
+      "Stipend",
+      "Fees"
+    ],
+    "nationality": {
+      "rule": "unknown",
+      "countries": [],
+      "groups": [],
+      "note": "The page does not state a nationality limit."
+    },
+    "fields": [],
+    "fieldsNote": "",
+    "languageTest": "unknown",
+    "languageNote": "",
+    "dates": [
+      {
+        "type": "opens",
+        "date": "2027-08-01",
+        "label": "Applications open",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications open 1 August 2027 and close 1 October 2027."
+      },
+      {
+        "type": "deadline",
+        "date": "2027-10-01",
+        "label": "Application deadline",
+        "levels": [],
+        "countries": [],
+        "note": "",
+        "quote": "Applications open 1 August 2027 and close 1 October 2027."
+      }
+    ],
+    "cycle": "2028",
+    "confirmedOn": "2027-01-01"
   }
 ]
