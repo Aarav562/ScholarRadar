@@ -102,6 +102,7 @@ class Engine {
       const zoom = clamp(26 / Math.max(place.span, 4), 1.1, 3.5);
       this.fly({ lng: place.lng, lat: clamp(place.lat, -MAX_TILT, MAX_TILT), zoom }, animate);
     }
+    else if (animate && this.view.zoom > HOME.zoom) this.fly({ ...this.view, zoom: HOME.zoom }, true);
     this.request();
   }
 
