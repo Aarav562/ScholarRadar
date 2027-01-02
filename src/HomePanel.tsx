@@ -1,10 +1,14 @@
+import { ArrowRight, ChevronDown } from 'lucide-react';
 import type { ReactNode } from 'react';
 import type { Scholarship } from '../shared/schema.ts';
 import { ALL_COUNTRIES } from './countries.ts';
 import { byDeadline, status, type Filters } from './filters.ts';
-import { ScholarshipCard } from './ScholarshipCard.tsx';
+import { Flag } from './Flag.tsx';
+import { ScholarshipRow } from './ScholarshipRow.tsx';
+import { findCountries, findScholarships } from './search.ts';
+import { SearchField } from './SearchField.tsx';
 
-const SOONEST = 3;
+const SOONEST = 5;
 const MAX_FOUND = 20;
 
 interface Props {
@@ -18,55 +22,76 @@ interface Props {
   onClear: () => void;
 }
 
-const plain = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase();
-
 export function HomePanel({ scholarships, counts, filters, today, search, activeFilters, onSearch, onClear }: Props) {
-  const query = plain(search.trim());
+  const query = search.trim();
   const order = byDeadline(today, filters);
-  const countries = ALL_COUNTRIES.filter(({ name }) => plain(name).includes(query));
+  const countries = query ? findCountries(query) : ALL_COUNTRIES;
   const withSome = countries.filter(({ code }) => counts.has(code));
   const without = countries.filter(({ code }) => !counts.has(code));
-  const found = query ? scholarships.filter((item) => plain(`${item.name} ${item.provider}`).includes(query)).sort(order) : [];
-  const soonest = query ? [] : scholarships.filter((item) => status(item, today, filters).state === 'open').sort(order).slice(0, SOONEST);
+  const found = query ? findScholarships(scholarships, query).sort(order) : [];
+  const open = query ? [] : scholarships.filter((item) => status(item, today, filters).state === 'open').sort(order);
 
-  const cards = (items: Scholarship[]) => (
-    <ul className="cards">
-      {items.map((item) => <li key={item.id}><ScholarshipCard scholarship={item} filters={filters} levels={filters.levels} today={today} showCountry /></li>)}
+  const rows = (items: Scholarship[]) => (
+    <ul className="rows">
+      {items.map((item) => <li key={item.id}><ScholarshipRow scholarship={item} filters={filters} levels={filters.levels} today={today} showCountry /></li>)}
     </ul>
   );
   const links = (items: typeof countries) => (
     <ul className="countries">
       {items.map(({ code, name }) => (
-        <li key={code}><a href={`#/${code}`}>{name}{counts.has(code) && <span>{counts.get(code)}</span>}</a></li>
+        <li key={code}><a href={`#/${code}`}><Flag code={code} size={18} /><span>{name}</span>{counts.has(code) && <b>{counts.get(code)}</b>}</a></li>
       ))}
     </ul>
   );
 
   return (
     <div>
-      <h2 className="title" tabIndex={-1}>Where do you want to study?</h2>
-      <p className="muted" role="status">
+      <h2 className="title" tabIndex={-1}>Explore scholarships</h2>
+      <p className="lede" role="status">
         {scholarships.length} scholarship{scholarships.length === 1 ? '' : 's'} in {counts.size} {counts.size === 1 ? 'country' : 'countries'}
-        {activeFilters ? ' match your filters' : ''}. Pick any country here or on the globe.
+        {activeFilters ? ` match${scholarships.length === 1 ? 'es' : ''} your filters` : ''}
       </p>
-      <input type="search" placeholder="Search countries or scholarships" aria-label="Search countries or scholarships" value={search} onChange={(e) => onSearch(e.target.value)} />
+      <SearchField value={search} placeholder="Search countries or scholarships" onChange={onSearch} />
       {activeFilters}
 
-      {scholarships.length === 0 && !query && <button type="button" className="primary" onClick={onClear}>Clear filters</button>}
-      {query && countries.length + found.length === 0 && <p className="empty">Nothing matches “{search.trim()}”. Check the spelling, or remove a filter.</p>}
+      {scholarships.length === 0 && !query && (
+        <div className="empty">
+          <h3>No scholarship fits all of these filters</h3>
+          <p>Remove one above, or start again.</p>
+          <button type="button" className="secondary" onClick={onClear}>Clear filters</button>
+        </div>
+      )}
+      {query && countries.length + found.length === 0 && (
+        <div className="empty">
+          <h3>Nothing matches “{query}”</h3>
+          <p>{activeFilters ? 'Your filters may be hiding it.' : 'Check the spelling, or try the country’s name.'}</p>
+          {activeFilters ? <button type="button" className="secondary" onClick={onClear}>Clear filters</button> : <button type="button" className="secondary" onClick={() => onSearch('')}>Clear search</button>}
+        </div>
+      )}
 
-      {soonest.length > 0 && <section><h3>Closing soonest</h3>{cards(soonest)}</section>}
-      {query && countries.length > 0 && <section><h3>Countries</h3>{links([...withSome, ...without])}</section>}
-      {found.length > 0 && (
-        <section>
-          <h3>Scholarships <span>{found.length}</span></h3>
-          {cards(found.slice(0, MAX_FOUND))}
-          {found.length > MAX_FOUND && <p className="muted small">Showing the first {MAX_FOUND}. Type more to narrow it down.</p>}
+      {open.length > 0 && (
+        <section className="block">
+          <div className="block-head">
+            <h3>Upcoming deadlines</h3>
+            <a className="text-button" href="#/browse">Browse all <ArrowRight size={14} aria-hidden="true" /></a>
+          </div>
+          {rows(open.slice(0, SOONEST))}
         </section>
       )}
-      {!query && withSome.length > 0 && <section><h3>Countries with scholarships</h3>{links(withSome)}</section>}
+      {query && countries.length > 0 && <section className="block"><h3>Countries</h3>{links([...withSome, ...without])}</section>}
+      {found.length > 0 && (
+        <section className="block">
+          <h3>Scholarships <span>{found.length}</span></h3>
+          {rows(found.slice(0, MAX_FOUND))}
+          {found.length > MAX_FOUND && <p className="hint">Showing the first {MAX_FOUND}. Type more to narrow it down.</p>}
+        </section>
+      )}
+      {!query && withSome.length > 0 && <section className="block"><h3>Countries <span>{withSome.length}</span></h3>{links(withSome)}</section>}
       {!query && (
-        <details className="more"><summary>{without.length} more countries and territories</summary>{links(without)}</details>
+        <details className="more">
+          <summary><ChevronDown size={16} aria-hidden="true" /> {without.length} countries with none {activeFilters ? 'matching' : 'listed'}</summary>
+          {links(without)}
+        </details>
       )}
     </div>
   );

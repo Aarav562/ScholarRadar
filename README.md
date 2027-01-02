@@ -5,7 +5,9 @@ Find scholarships to study abroad. Turn the globe, pick a country, and see its f
 - 137 scholarships in 68 countries, each written from a page by the provider, a government or a partner university
 - Any country can be picked on the globe. Each one also shows how many scholarships abroad are open to its citizens
 - Filters for nationality, study level, funding, field, deadline and language test
-- Light and dark themes, phone layout, and a country list for when the globe can't be used
+- The globe shades each country by how many scholarships match the filters
+- **Browse scholarships** lists all of them, closing soonest first, for when the globe can't be used
+- Light and dark themes, tablet and phone layouts, and `/` to search
 
 Always check the official page before you apply. Dates change.
 

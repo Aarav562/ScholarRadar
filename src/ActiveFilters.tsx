@@ -1,3 +1,4 @@
+import { X } from 'lucide-react';
 import { countryName } from './countries.ts';
 import { NO_FILTERS, SOON_DAYS, type Filters } from './filters.ts';
 import { FIELD_LABEL, FUNDING_LABEL, LEVEL_LABEL, MONTHS } from './labels.ts';
@@ -20,13 +21,13 @@ export function ActiveFilters({ filters, onChange }: { filters: Filters; onChang
   if (list.length === 0) return null;
 
   return (
-    <div className="active" role="group" aria-label="Filters in use">
+    <div className="active-filters" role="group" aria-label="Filters in use">
       {list.map(([label, without]) => (
         <button key={label} type="button" aria-label={`Remove filter: ${label}`} onClick={() => onChange({ ...filters, ...without })}>
-          {label} <span aria-hidden="true">×</span>
+          {label} <X size={13} aria-hidden="true" />
         </button>
       ))}
-      {list.length > 1 && <button type="button" className="link" onClick={() => onChange(NO_FILTERS)}>Clear all</button>}
+      {list.length > 1 && <button type="button" className="text-button" onClick={() => onChange(NO_FILTERS)}>Clear all</button>}
     </div>
   );
 }

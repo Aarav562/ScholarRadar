@@ -1,6 +1,9 @@
+import { Minus, Plus, RotateCcw } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Cap } from './Cap.tsx';
 import { countryName } from './countries.ts';
+import { Flag } from './Flag.tsx';
+import { stepOf } from './scale.ts';
 import type { Theme } from './useTheme.ts';
 import { COARSE_STEP, placeAt, toVector, WORLD, type Line, type Outline, type Place } from './world.ts';
 
@@ -8,12 +11,15 @@ const RAD = Math.PI / 180;
 const MIN_ZOOM = 0.8;
 const MAX_ZOOM = 14;
 const MAX_TILT = 85;
-const HOME = { lng: 15, lat: 25, zoom: 1 };
+/** Shows Europe, Africa and most of Asia, where most listed countries are. */
+const HOME = { lng: 28, lat: 32, zoom: 1 };
 /** Share of the smaller screen side that the globe's radius takes at zoom 1. */
 const RADIUS = 0.455;
 /** A press that moves less than this many pixels is a click. */
 const CLICK_SLOP = 6;
 const HIT_PIXELS = 12;
+/** From this globe radius in pixels, markers have room for their number. */
+const NUMBERS_RADIUS = 520;
 
 interface View {
   lng: number;
@@ -21,9 +27,20 @@ interface View {
   zoom: number;
 }
 
+/** `steps` colours land by its number of scholarships: none, then the three steps of scale.ts. The legend in styles.css repeats them. */
 const COLORS = {
-  light: { high: '#ffffff', low: '#dbe3e7', land: '#aab7be', hover: '#8b9aa3', border: '#eef2f4', selected: '#0d6b6e', glow: 'rgba(70, 100, 115, 0.13)', shade: 'rgba(25, 45, 60, 0.2)' },
-  dark: { high: '#1b2a37', low: '#0c1620', land: '#4a5d6c', hover: '#667b8b', border: '#15222d', selected: '#5fd0be', glow: 'rgba(130, 175, 200, 0.2)', shade: 'rgba(0, 0, 0, 0.42)' },
+  light: {
+    high: '#dbe7e8', low: '#b9cfd3', grid: 'rgba(40, 80, 90, 0.13)', rim: 'rgba(40, 80, 90, 0.35)',
+    steps: ['#f1efe7', '#b5d3c3', '#77b09a', '#3c8a73'], border: 'rgba(70, 95, 90, 0.5)',
+    lift: 'rgba(23, 60, 48, 0.16)', outline: '#192923', selected: '#14362c',
+    marker: '#ffffff', ink: '#176b57', glow: 'rgba(70, 110, 120, 0.13)', shade: 'rgba(25, 55, 65, 0.26)',
+  },
+  dark: {
+    high: '#1b3442', low: '#0f202b', grid: 'rgba(170, 205, 220, 0.09)', rim: 'rgba(150, 190, 205, 0.32)',
+    steps: ['#3a4a53', '#2f6259', '#34877a', '#43ad94'], border: 'rgba(8, 18, 25, 0.75)',
+    lift: 'rgba(255, 255, 255, 0.16)', outline: '#e8edf2', selected: '#e3f3ec',
+    marker: '#0b1118', ink: '#8fe3ca', glow: 'rgba(110, 165, 185, 0.16)', shade: 'rgba(3, 8, 12, 0.5)',
+  },
 };
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -36,6 +53,12 @@ class Engine {
   onSelect: (code: string) => void = () => {};
   badge: HTMLElement | null = null;
   selected: Place | undefined;
+  /** A search match, pointed out but not picked. */
+  private focused: Place | undefined;
+  private groups: Place[][] = [[...WORLD.places.values()], [], [], []];
+  private readonly marked = new Set<Place>();
+  /** Smallest count first, so the largest is drawn on top. */
+  private markers: { place: Place; count: number }[] = [];
 
   private readonly canvas: HTMLCanvasElement;
   private readonly ctx: CanvasRenderingContext2D;
@@ -104,6 +127,32 @@ class Engine {
     }
     else if (animate && this.view.zoom > HOME.zoom) this.fly({ ...this.view, zoom: HOME.zoom }, true);
     this.request();
+  }
+
+  setCounts(counts: ReadonlyMap<string, number>) {
+    this.groups = [[], [], [], []];
+    this.markers = [];
+    this.marked.clear();
+    for (const place of WORLD.places.values()) {
+      const count = counts.get(place.code) ?? 0;
+      this.groups[stepOf(count)]!.push(place);
+      if (count === 0) continue;
+      this.markers.push({ place, count });
+      this.marked.add(place);
+    }
+    this.markers.sort((a, b) => a.count - b.count);
+    this.request();
+  }
+
+  focus(place: Place | undefined) {
+    if (place === this.focused) return;
+    this.focused = place;
+    if (place) this.fly({ lng: place.lng, lat: clamp(place.lat, -MAX_TILT, MAX_TILT), zoom: clamp(this.view.zoom, 1, 2) }, true);
+    this.request();
+  }
+
+  reset() {
+    this.fly(HOME, true);
   }
 
   zoomBy(factor: number) {
@@ -203,7 +252,7 @@ class Engine {
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     ctx.clearRect(0, 0, width, height);
 
-    const glow = ctx.createRadialGradient(cx, cy, radius * 0.96, cx, cy, radius * 1.14);
+    const glow = ctx.createRadialGradient(cx, cy, radius * 0.98, cx, cy, radius * 1.07);
     glow.addColorStop(0, colors.glow);
     glow.addColorStop(1, 'rgba(0, 0, 0, 0)');
     ctx.fillStyle = glow;
@@ -219,30 +268,40 @@ class Engine {
 
     ctx.save();
     ctx.clip(disc);
-    ctx.fillStyle = colors.land;
+    ctx.lineJoin = 'round';
     ctx.beginPath();
-    for (const place of WORLD.places.values()) this.trace(place);
-    for (const { rings } of WORLD.unnamed) this.traceRings(rings);
-    ctx.fill();
-    this.fillPlace(this.hovered, colors.hover);
+    for (const line of WORLD.grid) this.traceLine(line);
+    ctx.strokeStyle = colors.grid;
+    ctx.lineWidth = 1;
+    ctx.stroke();
+
+    this.groups.forEach((places, step) => {
+      ctx.fillStyle = colors.steps[step]!;
+      ctx.beginPath();
+      for (const place of places) this.trace(place);
+      if (step === 0) for (const { rings } of WORLD.unnamed) this.traceRings(rings);
+      ctx.fill();
+    });
     this.fillPlace(this.selected, colors.selected);
 
     ctx.beginPath();
     for (const line of WORLD.borders) this.traceLine(line);
     ctx.strokeStyle = colors.border;
     ctx.lineWidth = clamp(0.5 + view.zoom * 0.12, 0.6, 1.4);
-    ctx.lineJoin = 'round';
     ctx.stroke();
+    for (const place of new Set([this.focused, this.hovered])) this.liftPlace(place);
 
+    ctx.lineWidth = 1;
     for (const place of WORLD.places.values()) {
-      if (!place.dot) continue;
+      if (!place.dot || this.marked.has(place)) continue;
       const at = this.project(place);
       if (!at) continue;
       const active = place === this.selected || place === this.hovered;
       ctx.beginPath();
       ctx.arc(at.x, at.y, (active ? 4.5 : 2.4) * clamp(view.zoom, 1, 1.8), 0, Math.PI * 2);
-      ctx.fillStyle = place === this.selected ? colors.selected : place === this.hovered ? colors.hover : colors.land;
+      ctx.fillStyle = place === this.selected ? colors.selected : colors.steps[0]!;
       ctx.fill();
+      ctx.strokeStyle = active ? colors.outline : colors.border;
       ctx.stroke();
     }
 
@@ -252,8 +311,49 @@ class Engine {
     ctx.fillStyle = shade;
     ctx.fill(disc);
     ctx.restore();
+    ctx.strokeStyle = colors.rim;
+    ctx.lineWidth = 1;
+    ctx.stroke(disc);
+    this.drawMarkers();
 
     this.moveBadge();
+  }
+
+  private drawMarkers() {
+    const { ctx, colors, view } = this;
+    const numbers = this.radius >= NUMBERS_RADIUS;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.font = "600 11px 'Geist Variable', system-ui, sans-serif";
+    for (const { place, count } of this.markers) {
+      if (place === this.selected) continue;
+      const at = this.project(place, 0.12);
+      if (!at) continue;
+      const active = place === this.hovered || place === this.focused;
+      const size = numbers ? 9 : (1.4 + stepOf(count) * 1.1) * clamp(view.zoom * Math.min(1, this.radius / view.zoom / 240), 0.75, 1.4);
+      ctx.beginPath();
+      ctx.arc(at.x, at.y, size + (active ? 1.5 : 0), 0, Math.PI * 2);
+      ctx.fillStyle = colors.marker;
+      ctx.fill();
+      ctx.strokeStyle = active ? colors.outline : colors.ink;
+      ctx.lineWidth = active ? 2 : 1.25;
+      ctx.stroke();
+      if (!numbers) continue;
+      ctx.fillStyle = colors.ink;
+      ctx.fillText(String(count), at.x, at.y + 0.5);
+    }
+  }
+
+  private liftPlace(place: Place | null | undefined) {
+    if (!place || place === this.selected) return;
+    const { ctx, colors } = this;
+    ctx.beginPath();
+    this.trace(place);
+    ctx.fillStyle = colors.lift;
+    ctx.fill();
+    ctx.strokeStyle = colors.outline;
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
   }
 
   private fillPlace(place: Place | null | undefined, color: string) {
@@ -353,10 +453,11 @@ class Engine {
     }
   }
 
-  private project({ lng, lat }: { lng: number; lat: number }) {
+  /** Where a place is on screen, or null when it is behind the globe. A higher `limit` also leaves out the edge. */
+  private project({ lng, lat }: { lng: number; lat: number }, limit = 0.02) {
     const { m, radius } = this;
     const [x, y, z] = toVector(lng, lat);
-    if (m[6]! * x + m[7]! * y + m[8]! * z <= 0.02) return null;
+    if (m[6]! * x + m[7]! * y + m[8]! * z <= limit) return null;
     return { x: this.width / 2 + (m[0]! * x + m[1]! * y + m[2]! * z) * radius, y: this.height / 2 - (m[3]! * x + m[4]! * y + m[5]! * z) * radius };
   }
 
@@ -453,13 +554,17 @@ class Engine {
 }
 
 interface Props {
+  /** Whether filters are narrowing the counts. */
+  filtered: boolean;
   counts: ReadonlyMap<string, number>;
   selected: string | null;
+  /** A country to turn to without picking it. */
+  focused: string | null;
   theme: Theme;
   onSelect: (code: string) => void;
 }
 
-export default function Globe({ counts, selected, theme, onSelect }: Props) {
+export default function Globe({ filtered, counts, selected, focused, theme, onSelect }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const badge = useRef<HTMLDivElement>(null);
@@ -490,6 +595,9 @@ export default function Globe({ counts, selected, theme, onSelect }: Props) {
     engine.current!.onSelect = onSelect;
   }, [onSelect]);
 
+  useEffect(() => engine.current!.setCounts(counts), [counts]);
+  useEffect(() => engine.current!.focus(focused ? WORLD.places.get(focused) : undefined), [focused]);
+
   const first = useRef(true);
   useEffect(() => {
     engine.current!.select(selected ? WORLD.places.get(selected) : undefined, !first.current);
@@ -504,13 +612,15 @@ export default function Globe({ counts, selected, theme, onSelect }: Props) {
       ref={box}
       onKeyDown={(event) => {
         const turns: Record<string, [number, number]> = { ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, 15], ArrowDown: [0, -15] };
+        if (event.target === canvas.current && (event.key === '+' || event.key === '=')) engine.current?.zoomBy(1.5);
+        if (event.target === canvas.current && event.key === '-') engine.current?.zoomBy(1 / 1.5);
         const by = turns[event.key];
         if (!by) return;
         event.preventDefault();
         engine.current?.turnBy(...by);
       }}
     >
-      <canvas ref={canvas} tabIndex={0} role="img" aria-label="Globe. Use the arrow keys to turn it, or pick a country from the list." />
+      <canvas ref={canvas} tabIndex={0} role="img" aria-label="Globe. Use the arrow keys to turn it and + or - to zoom, or pick a country from the list." />
       <div className="badge" ref={badge} hidden={!selected}>
         {selected && (
           <div className="badge-body" key={selected}>
@@ -522,14 +632,16 @@ export default function Globe({ counts, selected, theme, onSelect }: Props) {
       <div className="tip-anchor" ref={tip} aria-hidden="true">
         {hovered && hovered !== selected && (
           <div className="globe-tip">
+            <Flag code={hovered} />
             <strong>{countryName(hovered)}</strong>
-            {count > 0 && <span>{count} scholarship{count === 1 ? '' : 's'}</span>}
+            <span>{count > 0 ? `${count} ${filtered ? 'matching ' : ''}scholarship${count === 1 ? '' : 's'}` : filtered ? 'None match your filters' : 'None listed'}</span>
           </div>
         )}
       </div>
-      <div className="globe-controls" role="group" aria-label="Globe zoom">
-        <button type="button" onClick={() => engine.current?.zoomBy(1.5)} aria-label="Zoom in">+</button>
-        <button type="button" onClick={() => engine.current?.zoomBy(1 / 1.5)} aria-label="Zoom out">−</button>
+      <div className="globe-controls" role="group" aria-label="Globe view">
+        <button type="button" onClick={() => engine.current?.zoomBy(1.5)} aria-label="Zoom in" data-tip="Zoom in"><Plus size={17} /></button>
+        <button type="button" onClick={() => engine.current?.zoomBy(1 / 1.5)} aria-label="Zoom out" data-tip="Zoom out"><Minus size={17} /></button>
+        <button type="button" onClick={() => engine.current?.reset()} aria-label="Reset view" data-tip="Reset view"><RotateCcw size={15} /></button>
       </div>
     </div>
   );

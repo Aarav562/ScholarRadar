@@ -101,6 +101,39 @@ function toShape(rings: Position[][]): Shape {
 
 const size = ({ box: [west, south, east, north] }: Shape) => (east - west) * (north - south) * Math.cos(((north + south) / 2) * RAD);
 
+function inRing(ring: Position[], lng: number, lat: number): boolean {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [x1, y1] = ring[i] as [number, number];
+    const [x2, y2] = ring[j] as [number, number];
+    if (y1 > lat !== y2 > lat && lng < ((x2 - x1) * (lat - y1)) / (y2 - y1) + x1) inside = !inside;
+  }
+  return inside;
+}
+
+/** A point on the land itself: the middle of the shape, or of its widest strip where the middle falls outside it, as in Norway. */
+function middle({ flat, box: [west, south, east, north] }: Shape): [lng: number, lat: number] {
+  const ring = flat[0]!;
+  const center: [number, number] = [(west + east) / 2, (south + north) / 2];
+  if (inRing(ring, ...center)) return center;
+  let best = center;
+  let widest = 0;
+  for (let i = 1; i < 16; i++) {
+    const lat = south + ((north - south) * i) / 16;
+    const edges = ring
+      .flatMap(([x1, y1], k) => {
+        const [x2, y2] = ring[(k + 1) % ring.length]!;
+        return y1! > lat !== y2! > lat ? [x1! + ((x2! - x1!) * (lat - y1!)) / (y2! - y1!)] : [];
+      })
+      .sort((a, b) => a - b);
+    for (let k = 0; k + 1 < edges.length; k += 2) {
+      const width = (edges[k + 1]! - edges[k]!) * Math.cos(lat * RAD);
+      if (width > widest) [widest, best] = [width, [(edges[k]! + edges[k + 1]!) / 2, lat]];
+    }
+  }
+  return best;
+}
+
 /** Places missing from the map, or drawn there as part of another country. */
 const EXTRA: Record<string, [lat: number, lng: number, dot: boolean]> = {
   TUV: [-8.52, 179.2, true], GIB: [36.14, -5.35, true], TKL: [-9.17, -171.83, true], CXR: [-10.49, 105.63, true],
@@ -124,27 +157,24 @@ function build() {
   const places = new Map<string, Place>();
   for (const [code, shapes] of byCode) {
     // The largest piece stands for the country, so France is not placed near French Guiana.
-    const [west, south, east, north] = shapes.reduce((a, b) => (size(b) > size(a) ? b : a)).box;
+    const main = shapes.reduce((a, b) => (size(b) > size(a) ? b : a));
+    const [west, south, east, north] = main.box;
+    const [lng, lat] = middle(main);
     const span = Math.max(east - west, north - south);
-    places.set(code, { code, lat: (south + north) / 2, lng: ((west + east) / 2 + 540) % 360 - 180, span, shapes, dot: span < DOT_SPAN });
+    places.set(code, { code, lat, lng: ((lng + 540) % 360) - 180, span, shapes, dot: span < DOT_SPAN });
   }
   for (const [code, [lat, lng, dot]] of Object.entries(EXTRA)) places.set(code, { code, lat, lng, span: 1, shapes: [], dot });
 
+  /** Lines of longitude and latitude, every 30 degrees. */
+  const grid: Outline[] = [];
+  for (let lng = -180; lng < 180; lng += 30) grid.push(toOutline([[lng, -80], [lng, 0], [lng, 80]]));
+  for (let lat = -60; lat <= 60; lat += 30) grid.push(toOutline([[-180, lat], [0, lat], [180, lat]]));
+
   const borders = mesh(topology, topology.objects.countries, (a, b) => a !== b && (a as { id?: string }).id !== (b as { id?: string }).id);
-  return { places, unnamed, borders: borders.coordinates.map((line) => toOutline(unwrap(line))) };
+  return { places, unnamed, grid, borders: borders.coordinates.map((line) => toOutline(unwrap(line))) };
 }
 
 export const WORLD = build();
-
-function inRing(ring: Position[], lng: number, lat: number): boolean {
-  let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [x1, y1] = ring[i] as [number, number];
-    const [x2, y2] = ring[j] as [number, number];
-    if (y1 > lat !== y2 > lat && lng < ((x2 - x1) * (lat - y1)) / (y2 - y1) + x1) inside = !inside;
-  }
-  return inside;
-}
 
 /** The country at a point. A small one within `reach` degrees wins, so islands are easy to pick. */
 export function placeAt(lng: number, lat: number, reach: number): Place | undefined {

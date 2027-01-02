@@ -1,5 +1,4 @@
 import type { DateType, Field, Funding, LanguageTest, Level } from '../shared/schema.ts';
-import type { Status } from './filters.ts';
 
 export const LEVEL_LABEL: Record<Level, string> = { undergraduate: 'Undergraduate', graduate: 'Graduate', phd: 'PhD' };
 
@@ -45,18 +44,3 @@ export const MONTHS = Array.from({ length: 12 }, (_, i) =>
 
 export const formatDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-
-export function statusText(status: Status): string {
-  switch (status.state) {
-    case 'open': {
-      const left = status.daysLeft === 0 ? 'today' : status.daysLeft === 1 ? '1 day left' : `${status.daysLeft} days left`;
-      return `Closes ${formatDate(status.deadline.date!)} (${left})`;
-    }
-    case 'upcoming':
-      return `Opens ${formatDate(status.opens.date!)}`;
-    case 'closed':
-      return `Closed ${formatDate(status.deadline.date!)}`;
-    case 'unknown':
-      return 'No exact deadline yet';
-  }
-}

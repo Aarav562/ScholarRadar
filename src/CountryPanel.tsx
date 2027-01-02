@@ -1,9 +1,11 @@
+import { ArrowLeft } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { LEVELS, type Level, type Scholarship } from '../shared/schema.ts';
 import { countryName } from './countries.ts';
 import { byDeadline, type Filters } from './filters.ts';
+import { Flag } from './Flag.tsx';
 import { LEVEL_LABEL } from './labels.ts';
-import { ScholarshipCard } from './ScholarshipCard.tsx';
+import { ScholarshipRow } from './ScholarshipRow.tsx';
 
 interface Props {
   country: string;
@@ -29,22 +31,33 @@ export function CountryPanel({ country, scholarships, total, filters, today, act
   const shown = scholarships
     .filter((item) => tab === 'all' || item.levels.includes(tab))
     .sort(byDeadline(today, { levels, nationality: filters.nationality }));
+  const name = countryName(country);
 
   return (
     <div>
-      <button type="button" className="link back" onClick={onBack}>← All countries</button>
-      <h2 className="title" tabIndex={-1}>{countryName(country)}</h2>
+      <button type="button" className="back" onClick={onBack}><ArrowLeft size={16} aria-hidden="true" /> All countries</button>
+      <div className="country-head">
+        <Flag code={country} size={42} />
+        <div>
+          <h2 className="title" tabIndex={-1}>{name}</h2>
+          <p className="lede" role="status">
+            {activeFilters && total > 0
+              ? `${scholarships.length} of ${total} scholarship${total === 1 ? '' : 's'} match${scholarships.length === 1 ? 'es' : ''} your filters`
+              : total === 0 ? 'No scholarships listed' : `${total} scholarship${total === 1 ? '' : 's'}`}
+          </p>
+        </div>
+      </div>
       {activeFilters}
 
-      {total === 0 && <p className="empty">We haven’t found a scholarship for studying here that an official page confirms.</p>}
+      {total === 0 && <div className="empty"><p>We haven’t found a scholarship for studying here that an official page confirms.</p></div>}
       {total > 0 && scholarships.length === 0 && (
         <div className="empty">
-          <p>{total === 1 ? 'The one scholarship here doesn’t match your filters.' : `None of the ${total} scholarships here match your filters.`}</p>
-          <button type="button" className="primary" onClick={onClear}>Clear filters</button>
+          <h3>{total === 1 ? 'The one scholarship here doesn’t fit your filters' : `None of the ${total} scholarships here fit your filters`}</h3>
+          <button type="button" className="secondary" onClick={onClear}>Clear filters</button>
         </div>
       )}
 
-      {offered.length > 1 && (
+      {scholarships.length > 1 && offered.length > 1 && (
         <div className="tabs" role="group" aria-label="Study level">
           {(['all', ...offered] as const).map((level) => (
             <button key={level} type="button" aria-pressed={tab === level} onClick={() => setChosen(level)}>
@@ -56,15 +69,15 @@ export function CountryPanel({ country, scholarships, total, filters, today, act
       )}
 
       {shown.length > 0 && (
-        <ul className="cards">
-          {shown.map((item) => <li key={item.id}><ScholarshipCard scholarship={item} filters={filters} levels={levels} today={today} /></li>)}
+        <ul className="rows">
+          {shown.map((item) => <li key={item.id}><ScholarshipRow scholarship={item} filters={filters} levels={levels} today={today} /></li>)}
         </ul>
       )}
 
       {abroad > 0 && (
-        <section className="abroad">
-          <h3>From {countryName(country)}?</h3>
-          <p className="muted">{abroad} scholarship{abroad === 1 ? '' : 's'} in other countries {abroad === 1 ? 'is' : 'are'} open to you.</p>
+        <section className="block abroad">
+          <h3>Are you from {name}?</h3>
+          <p>{abroad} scholarship{abroad === 1 ? '' : 's'} in other countries accept{abroad === 1 ? 's' : ''} your nationality.</p>
           <button type="button" className="secondary" onClick={onAbroad}>Show scholarships abroad</button>
         </section>
       )}
